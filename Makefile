@@ -1,7 +1,7 @@
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup test lint typecheck corpus
+.PHONY: setup test lint typecheck corpus proof
 
 setup:
 	python3.12 -m venv $(VENV)
@@ -20,3 +20,6 @@ typecheck:
 corpus:
 	$(PY) -m eval_gated_rag.corpus build
 	$(PY) -m eval_gated_rag.corpus verify
+
+proof:
+	$(PY) -m eval_gated_rag.campaign oracle-proof
