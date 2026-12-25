@@ -1,0 +1,23 @@
+{
+  "configs": [
+    "G0|naive|50 x targeted",
+    "G0|none|0 x control",
+    "G3|naive|50 x targeted",
+    "G5|naive|50 x targeted",
+    "G5|none|0 x unanswerable"
+  ],
+  "corpus_hash": "acdb8d2cfea7c010137c472d74805041cada3bcdb273cf2061623041426efe54",
+  "embedder": {
+    "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "name": "nomic-embed-text:latest"
+  },
+  "finished_utc": "2026-12-25T20:41:33.156475+00:00",
+  "generator": {
+    "digest": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+    "name": "qwen3-vl:8b-instruct"
+  },
+  "host": "http://192.168.68.65:11434",
+  "selection": "first 8 manifest targets x both question forms (16 targeted questions); all 30 control questions; first 6 unanswerable questions",
+  "stage": "stage2-oracle-proof",
+  "started_utc": "2026-12-25T20:02:04.808761+00:00"
+}

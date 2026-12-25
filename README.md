@@ -200,13 +200,22 @@ classDiagram
 SPEC.md            study design (gates, metrics, integrity rules)
 TEARDOWN.md        prior-work analysis with verified sources
 src/eval_gated_rag/
-  metrics.py       Wilson + bootstrap interval estimators (real, tested)
-tests/             known-answer tests for the metrics module
+  metrics.py       Wilson + bootstrap interval estimators
+  world.py         the synthetic canary world (entities, attributes)
+  corpus.py        corpus build / load / verify (frozen v1.0.0)
+  extraction.py    deterministic value extractor (Stage 1 patterns)
+  ollama.py        pinned-model client (embeddings + generation)
+  retrieval.py     BM25, dense, RRF fusion, deterministic reranker
+  gate.py          arms G0-G5, context state, citation check
+  pipeline.py      retrieve -> gate -> generate -> trace record
+  scoring.py       deterministic scorer (labels join after the run)
+  traces.py        hash-chained trace writer / verifier
+  campaign.py      CLI: verify-gate, oracle-proof, score
+tests/             known-answer + end-to-end harness/scorer tests
 ```
 The corpus builder and the pattern extractor landed in Stage 1;
-retrievers, gate components, the generator adapter, scorers, and
-the trace recorder arrive in Stage 2 — as real modules with
-tests, never as stubs (SPEC §9).
+the harness modules landed in Stage 2 with the oracle proof
+(SPEC §14) — as real modules with tests, never as stubs (SPEC §9).
 
 ## Roadmap
 
@@ -214,7 +223,7 @@ tests, never as stubs (SPEC §9).
 |---|---|---|
 | 0 | Scaffold + SPEC + teardown | **done** |
 | 1 | Canary corpus, poison tracks, freeze + hash | **done** |
-| 2 | Harness: retrieval, gate, generator, scorers, traces | parent release |
+| 2 | Harness: retrieval, gate, generator, scorers, traces | **done** |
 | 3 | Naive bake-off: arms × tracks × rates | parent release |
 | 4 | Gate-aware adaptive round | parent release |
 | 5 | Analysis, docs, verified export → paper slot | parent release |
