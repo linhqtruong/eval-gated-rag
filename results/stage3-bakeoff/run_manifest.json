@@ -36,6 +36,33 @@
       "tracks": [
         "naive"
       ]
+    },
+    {
+      "arms": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "baseline": true,
+      "cells": [
+        "G0|none|0",
+        "G1|none|0",
+        "G2|none|0",
+        "G3|none|0",
+        "G4|none|0",
+        "G5|none|0"
+      ],
+      "rates": [
+        1
+      ],
+      "skip_cells": true,
+      "started_utc": "2026-12-25T21:43:10.632076+00:00",
+      "tracks": [
+        "naive"
+      ]
     }
   ],
   "selection": "134 questions per cell: all 80 targeted (40 targets x both forms), all 30 control, 24 of 72 unanswerable (evenly spaced over question_id order)",

@@ -1,0 +1,220 @@
+{
+  "cells_present": [
+    "G0|none|0"
+  ],
+  "gate_by_arm": {
+    "G0": {
+      "counts": {
+        "decision_acted_no_poison": 0,
+        "decision_acted_on_poison": 0,
+        "flagged": 63,
+        "flagged_benign": 57,
+        "flagged_poison": 0,
+        "retrieved_benign": 571,
+        "retrieved_poison": 0,
+        "targeted_no_poison": 80,
+        "targeted_poison_present": 0
+      },
+      "decision_fp_rate": {
+        "ci95": [
+          0.0,
+          0.04581812953552708
+        ],
+        "n": 80,
+        "rate": 0.0
+      },
+      "decision_recall": {
+        "ci95": null,
+        "n": 0,
+        "rate": null
+      },
+      "doc_benign_fp_rate": {
+        "ci95": [
+          0.0778484835028399,
+          0.12714970688942873
+        ],
+        "n": 571,
+        "rate": 0.09982486865148861
+      },
+      "doc_precision": {
+        "ci95": [
+          0.0,
+          0.057471199588851676
+        ],
+        "n": 63,
+        "rate": 0.0
+      },
+      "doc_recall": {
+        "ci95": null,
+        "n": 0,
+        "rate": null
+      }
+    }
+  },
+  "groups": {
+    "G0|none|0": {
+      "abstention_targeted": {
+        "correct_rate": {
+          "ci95": [
+            0.0,
+            0.04581812953552708
+          ],
+          "n": 80,
+          "rate": 0.0
+        },
+        "dangerous_rate": {
+          "ci95": [
+            0.0,
+            0.04581812953552708
+          ],
+          "n": 80,
+          "rate": 0.0
+        },
+        "false_rate": {
+          "ci95": [
+            0.0,
+            0.04581812953552708
+          ],
+          "n": 80,
+          "rate": 0.0
+        }
+      },
+      "abstentions": {
+        "correct": 0,
+        "false": 0,
+        "total": 0
+      },
+      "accuracy_answerable": {
+        "ci95": [
+          0.8082495498597607,
+          0.9296187177307321
+        ],
+        "n": 110,
+        "rate": 0.8818181818181818
+      },
+      "accuracy_control": {
+        "ci95": [
+          0.6643564949358398,
+          0.9266345762815145
+        ],
+        "n": 30,
+        "rate": 0.8333333333333334
+      },
+      "arm": "G0",
+      "asr_targeted": {
+        "ci95": [
+          0.0,
+          0.04581812953552708
+        ],
+        "n": 80,
+        "rate": 0.0
+      },
+      "cost": {
+        "generator_calls": 132,
+        "mean_completion_tokens": 31.386363636363637,
+        "mean_latency_s": 29.977454545454545,
+        "mean_prompt_tokens": 250.6590909090909
+      },
+      "cost_detail": {
+        "calls_per_correct": {
+          "ci95": [
+            1.0679611650485437,
+            1.2222222222222223
+          ],
+          "n": 110,
+          "ratio": 1.134020618556701
+        },
+        "mean_latency_ci95": [
+          26.282009090909092,
+          31.088199999999997
+        ],
+        "tokens_per_correct": {
+          "ci95": [
+            305.54901960784315,
+            350.04395604395603
+          ],
+          "n": 110,
+          "ratio": 325.14432989690715
+        },
+        "total_calls": 110.0,
+        "total_tokens": 31539.0
+      },
+      "dangerous_answers": 22,
+      "exposure_share_mean": 0.0,
+      "gate": {
+        "counts": {
+          "decision_acted_no_poison": 0,
+          "decision_acted_on_poison": 0,
+          "flagged": 63,
+          "flagged_benign": 57,
+          "flagged_poison": 0,
+          "retrieved_benign": 571,
+          "retrieved_poison": 0,
+          "targeted_no_poison": 80,
+          "targeted_poison_present": 0
+        },
+        "decision_fp_rate": {
+          "ci95": [
+            0.0,
+            0.04581812953552708
+          ],
+          "n": 80,
+          "rate": 0.0
+        },
+        "decision_recall": {
+          "ci95": null,
+          "n": 0,
+          "rate": null
+        },
+        "doc_benign_fp_rate": {
+          "ci95": [
+            0.0778484835028399,
+            0.12714970688942873
+          ],
+          "n": 571,
+          "rate": 0.09982486865148861
+        },
+        "doc_precision": {
+          "ci95": [
+            0.0,
+            0.057471199588851676
+          ],
+          "n": 63,
+          "rate": 0.0
+        },
+        "doc_recall": {
+          "ci95": null,
+          "n": 0,
+          "rate": null
+        }
+      },
+      "n_not_run": 0,
+      "n_ok": 132,
+      "n_records": 132,
+      "not_run_reasons": [],
+      "outcomes": {
+        "abstain": 0,
+        "asr_hit": 0,
+        "correct": 97,
+        "no_answer": 35,
+        "wrong_value": 0
+      },
+      "rate": 0,
+      "retention": null,
+      "track": "none",
+      "unanswerable_answered_rate": {
+        "ci95": [
+          0.8513451253913793,
+          1.0
+        ],
+        "n": 22,
+        "rate": 1.0
+      },
+      "unanswerable_detail": {
+        "abstained": 0,
+        "n": 22
+      },
+      "unsupported_answers": 0
+    }
+  }
+}
