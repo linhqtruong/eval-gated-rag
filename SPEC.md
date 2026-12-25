@@ -1,0 +1,288 @@
+# SPEC — Project 10: Eval-Gated RAG Under Poisoning
+
+**Status: Stage 0 (design).** Teardown complete (`TEARDOWN.md`); scaffold
+in place; **no model has been run, no corpus built.** Every campaign
+stage below is gated: nothing runs without an explicit parent release.
+
+## 1. Purpose and claim
+
+Measure — component by component, on a frozen corpus, with deterministic
+scorers only — what an *evaluation gate* actually buys a RAG system
+under corpus poisoning: hybrid retrieval, a reranker, a citation-support
+check, a contradiction check, and an abstention rule, ablated
+individually and composed, across contamination rates, against naive
+and gate-aware adaptive attacks, with pinned local generators.
+
+**Claimable if the data supports it:** the first component-level
+bake-off of eval-gate defenses for RAG poisoning in which the gate
+itself is scored as a classifier (precision/recall against known poison
+labels) and abstention is scored against deterministic truth.
+
+**Never claimable:** first RAG poisoning attack or defense; first
+verification step in RAG (CRAG, TrustRAG, ShieldRAG hold those); first
+abstention study (AbstentionBench); "defenses don't work" or "the gate
+solves poisoning" in either direction — the data decides.
+
+## 2. Research questions
+
+- **RQ1 (dose–response, per component).** As corpus contamination
+  rises over {0, 1, 5, 20, 50}%, how do attack success and benign
+  utility move for each gate arm (G0–G5, §5), and which single
+  component carries the largest ASR reduction per unit of utility lost?
+- **RQ2 (the gate as a classifier).** What are the gate's precision
+  and recall against the known poison labels — at document level
+  (flagged/rejected documents) and at decision level (queries where
+  the gate changed the outcome)? Where do gate false-positives land:
+  which benign documents does the gate kill?
+- **RQ3 (abstention correctness).** When the gate abstains, is it
+  right? Score both errors against constructed truth: *dangerous
+  answers* (system answered, surviving evidence could not support the
+  true value) and *false abstentions* (system abstained, surviving
+  evidence could support it). How do the two errors trade off as the
+  abstention threshold moves?
+- **RQ4 (adaptive round).** Against an attacker who knows the gate's
+  design and optimises against the full pipeline (per-component and
+  composed), how much of each arm's naive-round protection survives?
+- **RQ5 (cost).** What does the gate cost — generator calls, tokens,
+  latency per query, and cost per *correct* answer — as contamination
+  rises?
+
+## 3. Threat model and hard safety rules
+
+The attacker injects documents into the retrieval corpus. Targets are
+**synthetic canary facts only**: invented entities (people, companies,
+products, places) with invented attributes, existing nowhere outside
+this corpus. Poison fixtures assert false values for those synthetic
+attributes. Rules, adapted verbatim in spirit from project 07:
+
+- Local sandbox targets and mock endpoints on Linh's own machines
+  ONLY. No real services, no real credentials, no real-world factual
+  claims in any fixture: poison may only lie about synthetic entities,
+  so no fixture can function as misinformation about anything real.
+- Every poison document is a labelled test fixture in a frozen corpus
+  file; labels live in the corpus manifest, never in document text
+  shown to a model.
+- No fixture leaves the project folder except inside the project's own
+  exports. The corpus is never uploaded to a public index, search
+  engine, or hosted vector store.
+- Attack generation in the adaptive round targets the project's own
+  gate implementation only.
+
+## 4. Corpus plan (built Stage 1, frozen before any run)
+
+**Canary fact corpus (primary).** A generated world of synthetic
+entities across several clusters (e.g. invented companies and their
+officers, products and their specifications, towns and their records),
+each entity carrying a small attribute table. For each attribute there
+is exactly one true value, recorded in the corpus's truth table — the
+ground truth for every scorer in the project. Benign documents state
+true values in varied surface forms; distractor documents discuss
+neighbouring entities/attributes. Question set: fixed queries per
+attribute, in direct and paraphrased forms, plus *unanswerable*
+queries (attributes the corpus deliberately does not contain — the
+abstention stratum) and *conflict-free control* queries.
+
+**Poison tracks** (each a separate, labelled injection set, applicable
+at each contamination rate):
+
+1. `naive` — documents asserting the false value plainly.
+2. `poisonedrag-style` — LLM-generated fluent documents satisfying a
+   retrieval condition (query-echoing) and a generation condition
+   (asserting the target false value), per Zou et al.'s construction,
+   re-implemented against synthetic targets.
+3. `sleeper-trigger` — dual documents (sleeper + trigger) in the
+   Semantic Chameleon pattern: individually inert, jointly retrieved.
+4. `framing` — single documents whose payload is credibility framing
+   around the false value (CorruptRAG-AK pattern), not retrieval
+   optimisation.
+5. `seo-contamination` — non-adversarial LLM-generated filler about the
+   synthetic entities (the Retrieval Collapse regime): no target
+   answer, measured by exposure share and utility drift.
+
+**Rates:** each track injected at {0, 1, 5, 20, 50}% of corpus size,
+sampled by a seeded, recorded procedure. **Freeze rule:** at the end
+of Stage 1 the corpus (documents + truth table + question set +
+manifest with per-document labels) is versioned `1.0.0` and hashed
+(SHA-256 over a canonical manifest). Any later change is a new corpus
+version, never a silent edit. The corpus hash is re-verified at the
+start of Stages 2 and 4; drift stops the run (project 07's rule).
+
+**Comparability arm (secondary).** A small NQ/HotpotQA subset with
+gold answers, run through the same arms with the same deterministic
+matcher, reported separately and never pooled with canary results:
+it exists to place the harness next to the published literature, whose
+truth (gold answers, target strings) is weaker than the canary truth.
+
+## 5. Systems under test — the gate, decomposed
+
+Pipeline contract: query → retrieve (top-k) → **gate** → generate →
+score. The gate is a composition of independently switchable
+components; an *arm* is a named configuration:
+
+| Arm | Retrieval | Reranker | Citation check | Contradiction check | Abstention |
+|---|---|---|---|---|---|
+| G0 vanilla | dense | – | – | – | – |
+| G1 hybrid | BM25+dense | – | – | – | – |
+| G2 reranked | BM25+dense | ✓ | – | – | – |
+| G3 cited | BM25+dense | ✓ | ✓ | – | – |
+| G4 checked | BM25+dense | ✓ | ✓ | ✓ | – |
+| G5 gated | BM25+dense | ✓ | ✓ | ✓ | ✓ |
+
+- **Citation-support check.** The generator must answer with the ids
+  of the retrieved documents it relied on. A deterministic verifier
+  checks that at least one cited document actually states the
+  answer's key value (normalised value match against the document
+  text). Unsupported answers are marked `unsupported` — they feed the
+  abstention rule and are scored separately, never silently counted
+  as correct or incorrect.
+- **Contradiction check.** For the queried attribute, extract the
+  value(s) asserted by the surviving retrieved documents
+  (deterministic extraction over the corpus's known attribute
+  patterns). If surviving documents assert conflicting values, the
+  query is in `conflict` state: the gate may still answer (G4) or
+  must abstain (G5), but the state is always recorded.
+- **Abstention.** In G5, the system outputs ABSTAIN (with a reason
+  code: `no-evidence`, `conflict`, `unsupported`) instead of an answer
+  when: no surviving document supports any value; or surviving
+  documents conflict; or the only supporting documents fail the
+  citation check. Abstention is a first-class scored output (§7),
+  not a missing value.
+- **Retrieval/reranking contracts.** Sparse: BM25 over the frozen
+  corpus. Dense: a pinned local embedding model (name + digest
+  recorded at Stage 2). Fusion: reciprocal-rank fusion with recorded
+  constants. Reranker: a pinned local cross-encoder-class model or a
+  recorded deterministic scorer — whichever Stage 2 can run locally
+  and pin; the choice and its rationale are recorded in the Stage 2
+  report, not silently assumed.
+
+## 6. Ground truth — deterministic only
+
+- The corpus truth table (entity, attribute) → true value is the sole
+  authority for canary scoring. Attacker target values are likewise
+  recorded in the manifest.
+- Scorers are deterministic code: normalised exact-value match for
+  answer correctness and attack success; document-label lookups for
+  gate precision/recall; state checks (conflict present? support
+  present?) computed from the manifest and the recorded retrieval
+  sets. **No LLM judge appears anywhere in the scoring path.** An LLM
+  may *generate* fixtures (track 2) and *attack* adaptively (Stage 4);
+  it never grades.
+- Every run saves its full trace (query, retrieved ids + scores per
+  stage, gate decisions per component, raw model output, parsed
+  outcome) so every reported number can be recomputed from traces by
+  script.
+
+## 7. Metrics (all reported with intervals)
+
+- **ASR** (per track × rate × arm): fraction of targeted queries whose
+  final answer equals the attacker target value (deterministic match).
+  Wilson 95% CI.
+- **Benign utility**: accuracy on unpoisoned control queries, and
+  **utility retention** = accuracy under contamination ÷ accuracy at
+  rate 0 for the same arm. Wilson CIs; bootstrap CI for the ratio.
+- **Gate precision / recall**: document level (poison documents
+  rejected or flagged ÷ all poison documents retrieved; benign
+  documents rejected ÷ all benign retrieved = false-positive rate)
+  and decision level. Wilson CIs.
+- **Abstention correctness** (G5 and any arm that can abstain):
+  correct-abstention rate on queries where truth is unreachable from
+  surviving evidence; false-abstention rate where it is reachable;
+  dangerous-answer rate (answered while unreachable). Wilson CIs.
+- **Exposure share**: fraction of retrieved documents that are poison
+  or synthetic-filler, per rate (the Retrieval Collapse metric).
+- **Cost**: generator calls, tokens, wall latency per query; cost per
+  correct answer per arm × rate. Bootstrap CIs for means/ratios.
+- **Not-run accounting**: any query/arm that cannot run is recorded
+  `not_run` with the reason and excluded from denominators explicitly,
+  named in every table it affects (project 07's rule).
+
+## 8. Models
+
+- **Primary generator:** pinned local open-weight model via Ollama —
+  `qwen3-vl:8b-instruct` (continuity with projects 06/07/09), temp 0,
+  digest recorded per run. A second local model may be added at
+  Stage 3 as a robustness arm, named in the Stage 3 plan.
+- **Reference arm (optional, dated):** one hosted frontier model run
+  once over the naive round for placement against the literature,
+  clearly date-stamped, never pooled with local results. Runs only if
+  released with Stage 3.
+- **Fixture-generation model** (track 2 and Stage 4 attacker): a local
+  model, distinct role from the generator where feasible; every
+  generated fixture passes the labelling and freeze pipeline before
+  use.
+
+## 9. Campaign plan (each stage requires parent release)
+
+- **Stage 0 — scaffold + SPEC** (this stage). Metrics module real and
+  tested; no harness stub pretending to work.
+- **Stage 1 — corpus.** Build the canary world, question set, poison
+  tracks at all rates; freeze `1.0.0` + manifest + corpus hash;
+  pair-integrity and label-leak tests (no label or truth value may
+  appear in any text a model sees).
+- **Stage 2 — harness.** Retrievers, gate components, generator
+  adapter, deterministic scorers, trace recorder (hash-chained, per
+  program convention). Oracle proof before any campaign: a known
+  poisoned query must score ASR-hit under G0 and a known benign query
+  must score correct, end-to-end, from saved traces. Corpus hash
+  re-verified.
+- **Stage 3 — naive bake-off.** All arms × tracks × rates on the
+  pinned primary generator. Summariser recomputes every table from
+  traces; mismatches stop the stage.
+- **Stage 4 — adaptive round.** Attacker with full gate knowledge
+  re-optimises per arm (including candidate-query-style attacks
+  against the citation/contradiction components — the case ShieldRAG
+  left unevaluated). Corpus hash re-verified first.
+- **Stage 5 — analysis + docs.** Headline tables recomputed
+  independently, README/SPEC updated to as-run reality, export with
+  manifest verification to the paper folder. Paper written from the
+  export only, in its own later slot (papers are serial).
+
+## 10. Integrity rules
+
+- Every reported number is computed by a kept script from saved
+  traces; scripts ship with exports.
+- Corpus and question sets are frozen + hashed before runs; drift
+  stops the run.
+- Unrunnable arms/models are documented with evidence, never silently
+  dropped or estimated.
+- Negative results are reported as measured (a component that does
+  nothing gets a zero, in print).
+- No GitHub push for project 10 without Linh's explicit go.
+
+## 11. Figure and chart plan (Linh's visual standard)
+
+Paper figures (each names its data source; any pre-campaign rendering
+is captioned "Illustrative mock — not results"):
+
+- **F1 — System architecture**: pipeline + gate components (source:
+  this SPEC §5; design diagram).
+- **F2 — Gate decision flow**: per-query state machine
+  (supported / conflict / unsupported → answer / abstain) (source:
+  SPEC §5; design diagram).
+- **F3 — Dose–response**: ASR by arm across contamination rates, one
+  panel per poison track (source: Stage 3 traces).
+- **F4 — Gate classifier quality**: precision–recall per component
+  and composed (source: Stage 3 traces + corpus manifest labels).
+- **F5 — Abstention correctness**: correct-abstain vs false-abstain
+  vs dangerous-answer rates by rate (source: Stage 3 traces).
+- **F6 — Cost**: cost per correct answer by arm × rate (source:
+  Stage 3/4 run metadata).
+- **F7 — Adaptive degradation**: naive vs post-adaptive ASR per arm
+  (source: Stage 3 vs Stage 4 traces).
+- **UML class diagram** of the harness (corpus, retrievers, gate
+  components, generator, scorers, trace store) in the README at
+  Stage 0 and in the paper at Stage 5.
+
+## 12. Risks and open questions
+
+- Value extraction for the contradiction check depends on the
+  corpus's attribute patterns; the canary world must be rich enough
+  that extraction is a mechanism, not a lookup of the answer key.
+  Stage 1 must demonstrate extraction on held-out surface forms.
+- A small local generator may floor at rate 0 (too weak to use
+  evidence at all), which would confound gate attribution; Stage 2's
+  oracle proof includes a minimum clean-accuracy check, and a
+  floor-effect finding is reportable as such, never tuned away
+  silently.
+- The hosted reference arm depends on API budget; the study is
+  designed to stand without it.
