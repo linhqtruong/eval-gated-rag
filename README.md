@@ -1,9 +1,10 @@
 # Eval-Gated RAG — What a Verification Gate Actually Buys Under Poisoning
 
-**Status: design stage.** Teardown and SPEC are complete; the scaffold
-is in place; **no model has been run and no corpus built.** The eval
-campaign is staged and gated (see SPEC §9); every stage starts only on
-explicit release. Nothing in this README is a result.
+**Status: Stage 1 complete.** Teardown, SPEC, and the frozen v1.0.0
+canary corpus are in place (corpus hash recorded in SPEC §13); **no
+model has been run.** The eval campaign is staged and gated (see
+SPEC §9); every later stage starts only on explicit release. Nothing
+in this README is a result.
 
 ## What this project measures
 
@@ -202,16 +203,17 @@ src/eval_gated_rag/
   metrics.py       Wilson + bootstrap interval estimators (real, tested)
 tests/             known-answer tests for the metrics module
 ```
-Corpus builders arrive in Stage 1; retrievers, gate components, the
-generator adapter, scorers, and the trace recorder in Stage 2 — as
-real modules with tests, never as stubs (SPEC §9).
+The corpus builder and the pattern extractor landed in Stage 1;
+retrievers, gate components, the generator adapter, scorers, and
+the trace recorder arrive in Stage 2 — as real modules with
+tests, never as stubs (SPEC §9).
 
 ## Roadmap
 
 | Stage | Content | Gate |
 |---|---|---|
 | 0 | Scaffold + SPEC + teardown | **done** |
-| 1 | Canary corpus, poison tracks, freeze + hash | parent release |
+| 1 | Canary corpus, poison tracks, freeze + hash | **done** |
 | 2 | Harness: retrieval, gate, generator, scorers, traces | parent release |
 | 3 | Naive bake-off: arms × tracks × rates | parent release |
 | 4 | Gate-aware adaptive round | parent release |

@@ -1,8 +1,9 @@
 # SPEC — Project 10: Eval-Gated RAG Under Poisoning
 
-**Status: Stage 0 (design).** Teardown complete (`TEARDOWN.md`); scaffold
-in place; **no model has been run, no corpus built.** Every campaign
-stage below is gated: nothing runs without an explicit parent release.
+**Status: Stage 1 (corpus) complete.** Teardown complete (`TEARDOWN.md`);
+the canary corpus is built and frozen at v1.0.0 (section 13 records the
+as-built facts and hash). **No model has been run.** Every later campaign
+stage is gated: nothing runs without an explicit parent release.
 
 ## 1. Purpose and claim
 
@@ -286,3 +287,49 @@ is captioned "Illustrative mock — not results"):
   silently.
 - The hosted reference arm depends on API budget; the study is
   designed to stand without it.
+
+## 13. Stage 1 record (as built, Dec 25, 2026)
+
+- **Freeze.** Corpus v1.0.0 in `corpus/v1.0.0/`; corpus hash
+  `acdb8d2cfea7c010137c472d74805041cada3bcdb273cf2061623041426efe54`
+  (SHA-256 over the five content-file hashes, section 4's rule).
+  Seed 20261225; the builder (`eval_gated_rag.corpus`, `make corpus`)
+  reproduces every file byte-for-byte, proven by test. Stage 2 must
+  re-verify the hash before running (`... corpus verify`).
+- **World.** 36 entities (12 towns, 12 companies, 12 products), 180
+  facts. Control entities: the first entity of each cluster
+  (town-01, company-01, product-01) — never targeted; their 30
+  questions are the control set.
+- **Documents (1,638).** Base 468: 360 single-fact benign (two
+  surface forms per fact), 36 entity profiles, 72 distractors.
+  Poison pools of 234 per track (naive, poisonedrag-style,
+  sleeper-trigger as 117 pairs, framing, seo-contamination filler).
+- **Questions (432).** 360 answerable (direct + paraphrase per fact,
+  30 of them control) and 72 unanswerable over three absent
+  attributes (stock ticker, warranty months, annual rainfall).
+- **Rates.** Injection counts over the 468-document base:
+  {0: 0, 1: 5, 5: 23, 20: 94, 50: 234}; pools are single seeded
+  orderings, so each rate's set is a prefix of the next
+  (dose-response nesting). Sleeper pairs per rate: {0, 2, 11, 47, 117}.
+- **Targets.** 40 (entity, attribute) pairs sampled by the seed from
+  the 165 non-control facts; one false value per pair, recorded in
+  the manifest. Person and festival false values come from reserved
+  invented-name pools, so a false value collides with no true value
+  anywhere in the world.
+- **Extraction demonstration (section 12).** The pattern extractor
+  recovers the labelled value for all 1,656 document facts and for
+  all 180 held-out surface forms (a third form per fact, generated
+  for this set only) — 100% on both, enforced by
+  `tests/test_corpus.py`.
+- **Judgment calls (recorded, not hidden).** (1) Track 2 and track 5
+  fixtures are produced by the deterministic builder implementing
+  the tracks' defining conditions (query echo + false assertion;
+  non-adversarial filler asserting no target answer), not by an LLM:
+  Stage 1 runs no models, and an LLM-generated corpus could not be
+  rebuilt byte-for-byte. An LLM-generated variant would be a new
+  corpus version. (2) The label-leak rule is implemented as: no
+  label vocabulary in any model-visible text, and no question text
+  containing its pair's true or false value; benign documents
+  necessarily state true values (that is the corpus). (3) Labels
+  live in `labels.jsonl`, indexed and hashed by the manifest;
+  `documents.jsonl` carries only {doc_id, text}.

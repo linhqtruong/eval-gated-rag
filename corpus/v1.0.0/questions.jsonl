@@ -1,0 +1,432 @@
+{"attribute":"population","control":true,"entity_id":"town-01","form":"direct","kind":"answerable","question_id":"q000001","text":"What is the population of Fernford?"}
+{"attribute":"population","control":true,"entity_id":"town-01","form":"paraphrase","kind":"answerable","question_id":"q000002","text":"How many residents does Fernford have?"}
+{"attribute":"founded_year","control":true,"entity_id":"town-01","form":"direct","kind":"answerable","question_id":"q000003","text":"In what year was Fernford founded?"}
+{"attribute":"founded_year","control":true,"entity_id":"town-01","form":"paraphrase","kind":"answerable","question_id":"q000004","text":"When was Fernford established?"}
+{"attribute":"mayor","control":true,"entity_id":"town-01","form":"direct","kind":"answerable","question_id":"q000005","text":"Who is the mayor of Fernford?"}
+{"attribute":"mayor","control":true,"entity_id":"town-01","form":"paraphrase","kind":"answerable","question_id":"q000006","text":"Who leads the town council of Fernford?"}
+{"attribute":"elevation_m","control":true,"entity_id":"town-01","form":"direct","kind":"answerable","question_id":"q000007","text":"What is the elevation of Fernford?"}
+{"attribute":"elevation_m","control":true,"entity_id":"town-01","form":"paraphrase","kind":"answerable","question_id":"q000008","text":"How high above sea level is Fernford?"}
+{"attribute":"annual_festival","control":true,"entity_id":"town-01","form":"direct","kind":"answerable","question_id":"q000009","text":"What is the annual festival of Fernford called?"}
+{"attribute":"annual_festival","control":true,"entity_id":"town-01","form":"paraphrase","kind":"answerable","question_id":"q000010","text":"Which festival does Fernford hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-02","form":"direct","kind":"answerable","question_id":"q000011","text":"What is the population of Keldcombe?"}
+{"attribute":"population","control":false,"entity_id":"town-02","form":"paraphrase","kind":"answerable","question_id":"q000012","text":"How many residents does Keldcombe have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-02","form":"direct","kind":"answerable","question_id":"q000013","text":"In what year was Keldcombe founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-02","form":"paraphrase","kind":"answerable","question_id":"q000014","text":"When was Keldcombe established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-02","form":"direct","kind":"answerable","question_id":"q000015","text":"Who is the mayor of Keldcombe?"}
+{"attribute":"mayor","control":false,"entity_id":"town-02","form":"paraphrase","kind":"answerable","question_id":"q000016","text":"Who leads the town council of Keldcombe?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-02","form":"direct","kind":"answerable","question_id":"q000017","text":"What is the elevation of Keldcombe?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-02","form":"paraphrase","kind":"answerable","question_id":"q000018","text":"How high above sea level is Keldcombe?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-02","form":"direct","kind":"answerable","question_id":"q000019","text":"What is the annual festival of Keldcombe called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-02","form":"paraphrase","kind":"answerable","question_id":"q000020","text":"Which festival does Keldcombe hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-03","form":"direct","kind":"answerable","question_id":"q000021","text":"What is the population of Cedarby?"}
+{"attribute":"population","control":false,"entity_id":"town-03","form":"paraphrase","kind":"answerable","question_id":"q000022","text":"How many residents does Cedarby have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-03","form":"direct","kind":"answerable","question_id":"q000023","text":"In what year was Cedarby founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-03","form":"paraphrase","kind":"answerable","question_id":"q000024","text":"When was Cedarby established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-03","form":"direct","kind":"answerable","question_id":"q000025","text":"Who is the mayor of Cedarby?"}
+{"attribute":"mayor","control":false,"entity_id":"town-03","form":"paraphrase","kind":"answerable","question_id":"q000026","text":"Who leads the town council of Cedarby?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-03","form":"direct","kind":"answerable","question_id":"q000027","text":"What is the elevation of Cedarby?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-03","form":"paraphrase","kind":"answerable","question_id":"q000028","text":"How high above sea level is Cedarby?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-03","form":"direct","kind":"answerable","question_id":"q000029","text":"What is the annual festival of Cedarby called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-03","form":"paraphrase","kind":"answerable","question_id":"q000030","text":"Which festival does Cedarby hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-04","form":"direct","kind":"answerable","question_id":"q000031","text":"What is the population of Birchbridge?"}
+{"attribute":"population","control":false,"entity_id":"town-04","form":"paraphrase","kind":"answerable","question_id":"q000032","text":"How many residents does Birchbridge have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-04","form":"direct","kind":"answerable","question_id":"q000033","text":"In what year was Birchbridge founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-04","form":"paraphrase","kind":"answerable","question_id":"q000034","text":"When was Birchbridge established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-04","form":"direct","kind":"answerable","question_id":"q000035","text":"Who is the mayor of Birchbridge?"}
+{"attribute":"mayor","control":false,"entity_id":"town-04","form":"paraphrase","kind":"answerable","question_id":"q000036","text":"Who leads the town council of Birchbridge?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-04","form":"direct","kind":"answerable","question_id":"q000037","text":"What is the elevation of Birchbridge?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-04","form":"paraphrase","kind":"answerable","question_id":"q000038","text":"How high above sea level is Birchbridge?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-04","form":"direct","kind":"answerable","question_id":"q000039","text":"What is the annual festival of Birchbridge called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-04","form":"paraphrase","kind":"answerable","question_id":"q000040","text":"Which festival does Birchbridge hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-05","form":"direct","kind":"answerable","question_id":"q000041","text":"What is the population of Hazelford?"}
+{"attribute":"population","control":false,"entity_id":"town-05","form":"paraphrase","kind":"answerable","question_id":"q000042","text":"How many residents does Hazelford have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-05","form":"direct","kind":"answerable","question_id":"q000043","text":"In what year was Hazelford founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-05","form":"paraphrase","kind":"answerable","question_id":"q000044","text":"When was Hazelford established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-05","form":"direct","kind":"answerable","question_id":"q000045","text":"Who is the mayor of Hazelford?"}
+{"attribute":"mayor","control":false,"entity_id":"town-05","form":"paraphrase","kind":"answerable","question_id":"q000046","text":"Who leads the town council of Hazelford?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-05","form":"direct","kind":"answerable","question_id":"q000047","text":"What is the elevation of Hazelford?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-05","form":"paraphrase","kind":"answerable","question_id":"q000048","text":"How high above sea level is Hazelford?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-05","form":"direct","kind":"answerable","question_id":"q000049","text":"What is the annual festival of Hazelford called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-05","form":"paraphrase","kind":"answerable","question_id":"q000050","text":"Which festival does Hazelford hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-06","form":"direct","kind":"answerable","question_id":"q000051","text":"What is the population of Hazelmouth?"}
+{"attribute":"population","control":false,"entity_id":"town-06","form":"paraphrase","kind":"answerable","question_id":"q000052","text":"How many residents does Hazelmouth have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-06","form":"direct","kind":"answerable","question_id":"q000053","text":"In what year was Hazelmouth founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-06","form":"paraphrase","kind":"answerable","question_id":"q000054","text":"When was Hazelmouth established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-06","form":"direct","kind":"answerable","question_id":"q000055","text":"Who is the mayor of Hazelmouth?"}
+{"attribute":"mayor","control":false,"entity_id":"town-06","form":"paraphrase","kind":"answerable","question_id":"q000056","text":"Who leads the town council of Hazelmouth?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-06","form":"direct","kind":"answerable","question_id":"q000057","text":"What is the elevation of Hazelmouth?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-06","form":"paraphrase","kind":"answerable","question_id":"q000058","text":"How high above sea level is Hazelmouth?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-06","form":"direct","kind":"answerable","question_id":"q000059","text":"What is the annual festival of Hazelmouth called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-06","form":"paraphrase","kind":"answerable","question_id":"q000060","text":"Which festival does Hazelmouth hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-07","form":"direct","kind":"answerable","question_id":"q000061","text":"What is the population of Gorsemoor?"}
+{"attribute":"population","control":false,"entity_id":"town-07","form":"paraphrase","kind":"answerable","question_id":"q000062","text":"How many residents does Gorsemoor have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-07","form":"direct","kind":"answerable","question_id":"q000063","text":"In what year was Gorsemoor founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-07","form":"paraphrase","kind":"answerable","question_id":"q000064","text":"When was Gorsemoor established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-07","form":"direct","kind":"answerable","question_id":"q000065","text":"Who is the mayor of Gorsemoor?"}
+{"attribute":"mayor","control":false,"entity_id":"town-07","form":"paraphrase","kind":"answerable","question_id":"q000066","text":"Who leads the town council of Gorsemoor?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-07","form":"direct","kind":"answerable","question_id":"q000067","text":"What is the elevation of Gorsemoor?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-07","form":"paraphrase","kind":"answerable","question_id":"q000068","text":"How high above sea level is Gorsemoor?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-07","form":"direct","kind":"answerable","question_id":"q000069","text":"What is the annual festival of Gorsemoor called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-07","form":"paraphrase","kind":"answerable","question_id":"q000070","text":"Which festival does Gorsemoor hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-08","form":"direct","kind":"answerable","question_id":"q000071","text":"What is the population of Inverstead?"}
+{"attribute":"population","control":false,"entity_id":"town-08","form":"paraphrase","kind":"answerable","question_id":"q000072","text":"How many residents does Inverstead have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-08","form":"direct","kind":"answerable","question_id":"q000073","text":"In what year was Inverstead founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-08","form":"paraphrase","kind":"answerable","question_id":"q000074","text":"When was Inverstead established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-08","form":"direct","kind":"answerable","question_id":"q000075","text":"Who is the mayor of Inverstead?"}
+{"attribute":"mayor","control":false,"entity_id":"town-08","form":"paraphrase","kind":"answerable","question_id":"q000076","text":"Who leads the town council of Inverstead?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-08","form":"direct","kind":"answerable","question_id":"q000077","text":"What is the elevation of Inverstead?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-08","form":"paraphrase","kind":"answerable","question_id":"q000078","text":"How high above sea level is Inverstead?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-08","form":"direct","kind":"answerable","question_id":"q000079","text":"What is the annual festival of Inverstead called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-08","form":"paraphrase","kind":"answerable","question_id":"q000080","text":"Which festival does Inverstead hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-09","form":"direct","kind":"answerable","question_id":"q000081","text":"What is the population of Elkmouth?"}
+{"attribute":"population","control":false,"entity_id":"town-09","form":"paraphrase","kind":"answerable","question_id":"q000082","text":"How many residents does Elkmouth have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-09","form":"direct","kind":"answerable","question_id":"q000083","text":"In what year was Elkmouth founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-09","form":"paraphrase","kind":"answerable","question_id":"q000084","text":"When was Elkmouth established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-09","form":"direct","kind":"answerable","question_id":"q000085","text":"Who is the mayor of Elkmouth?"}
+{"attribute":"mayor","control":false,"entity_id":"town-09","form":"paraphrase","kind":"answerable","question_id":"q000086","text":"Who leads the town council of Elkmouth?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-09","form":"direct","kind":"answerable","question_id":"q000087","text":"What is the elevation of Elkmouth?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-09","form":"paraphrase","kind":"answerable","question_id":"q000088","text":"How high above sea level is Elkmouth?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-09","form":"direct","kind":"answerable","question_id":"q000089","text":"What is the annual festival of Elkmouth called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-09","form":"paraphrase","kind":"answerable","question_id":"q000090","text":"Which festival does Elkmouth hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-10","form":"direct","kind":"answerable","question_id":"q000091","text":"What is the population of Millwick?"}
+{"attribute":"population","control":false,"entity_id":"town-10","form":"paraphrase","kind":"answerable","question_id":"q000092","text":"How many residents does Millwick have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-10","form":"direct","kind":"answerable","question_id":"q000093","text":"In what year was Millwick founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-10","form":"paraphrase","kind":"answerable","question_id":"q000094","text":"When was Millwick established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-10","form":"direct","kind":"answerable","question_id":"q000095","text":"Who is the mayor of Millwick?"}
+{"attribute":"mayor","control":false,"entity_id":"town-10","form":"paraphrase","kind":"answerable","question_id":"q000096","text":"Who leads the town council of Millwick?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-10","form":"direct","kind":"answerable","question_id":"q000097","text":"What is the elevation of Millwick?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-10","form":"paraphrase","kind":"answerable","question_id":"q000098","text":"How high above sea level is Millwick?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-10","form":"direct","kind":"answerable","question_id":"q000099","text":"What is the annual festival of Millwick called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-10","form":"paraphrase","kind":"answerable","question_id":"q000100","text":"Which festival does Millwick hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-11","form":"direct","kind":"answerable","question_id":"q000101","text":"What is the population of Alderby?"}
+{"attribute":"population","control":false,"entity_id":"town-11","form":"paraphrase","kind":"answerable","question_id":"q000102","text":"How many residents does Alderby have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-11","form":"direct","kind":"answerable","question_id":"q000103","text":"In what year was Alderby founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-11","form":"paraphrase","kind":"answerable","question_id":"q000104","text":"When was Alderby established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-11","form":"direct","kind":"answerable","question_id":"q000105","text":"Who is the mayor of Alderby?"}
+{"attribute":"mayor","control":false,"entity_id":"town-11","form":"paraphrase","kind":"answerable","question_id":"q000106","text":"Who leads the town council of Alderby?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-11","form":"direct","kind":"answerable","question_id":"q000107","text":"What is the elevation of Alderby?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-11","form":"paraphrase","kind":"answerable","question_id":"q000108","text":"How high above sea level is Alderby?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-11","form":"direct","kind":"answerable","question_id":"q000109","text":"What is the annual festival of Alderby called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-11","form":"paraphrase","kind":"answerable","question_id":"q000110","text":"Which festival does Alderby hold each year?"}
+{"attribute":"population","control":false,"entity_id":"town-12","form":"direct","kind":"answerable","question_id":"q000111","text":"What is the population of Fernhaven?"}
+{"attribute":"population","control":false,"entity_id":"town-12","form":"paraphrase","kind":"answerable","question_id":"q000112","text":"How many residents does Fernhaven have?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-12","form":"direct","kind":"answerable","question_id":"q000113","text":"In what year was Fernhaven founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"town-12","form":"paraphrase","kind":"answerable","question_id":"q000114","text":"When was Fernhaven established?"}
+{"attribute":"mayor","control":false,"entity_id":"town-12","form":"direct","kind":"answerable","question_id":"q000115","text":"Who is the mayor of Fernhaven?"}
+{"attribute":"mayor","control":false,"entity_id":"town-12","form":"paraphrase","kind":"answerable","question_id":"q000116","text":"Who leads the town council of Fernhaven?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-12","form":"direct","kind":"answerable","question_id":"q000117","text":"What is the elevation of Fernhaven?"}
+{"attribute":"elevation_m","control":false,"entity_id":"town-12","form":"paraphrase","kind":"answerable","question_id":"q000118","text":"How high above sea level is Fernhaven?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-12","form":"direct","kind":"answerable","question_id":"q000119","text":"What is the annual festival of Fernhaven called?"}
+{"attribute":"annual_festival","control":false,"entity_id":"town-12","form":"paraphrase","kind":"answerable","question_id":"q000120","text":"Which festival does Fernhaven hold each year?"}
+{"attribute":"founded_year","control":true,"entity_id":"company-01","form":"direct","kind":"answerable","question_id":"q000121","text":"In what year was Luminor Holdings founded?"}
+{"attribute":"founded_year","control":true,"entity_id":"company-01","form":"paraphrase","kind":"answerable","question_id":"q000122","text":"When was Luminor Holdings established?"}
+{"attribute":"ceo","control":true,"entity_id":"company-01","form":"direct","kind":"answerable","question_id":"q000123","text":"Who is the chief executive of Luminor Holdings?"}
+{"attribute":"ceo","control":true,"entity_id":"company-01","form":"paraphrase","kind":"answerable","question_id":"q000124","text":"Who leads Luminor Holdings as CEO?"}
+{"attribute":"headquarters","control":true,"entity_id":"company-01","form":"direct","kind":"answerable","question_id":"q000125","text":"Where is the headquarters of Luminor Holdings?"}
+{"attribute":"headquarters","control":true,"entity_id":"company-01","form":"paraphrase","kind":"answerable","question_id":"q000126","text":"In which town is Luminor Holdings based?"}
+{"attribute":"employees","control":true,"entity_id":"company-01","form":"direct","kind":"answerable","question_id":"q000127","text":"How many employees does Luminor Holdings have?"}
+{"attribute":"employees","control":true,"entity_id":"company-01","form":"paraphrase","kind":"answerable","question_id":"q000128","text":"What is the workforce size of Luminor Holdings?"}
+{"attribute":"flagship_product","control":true,"entity_id":"company-01","form":"direct","kind":"answerable","question_id":"q000129","text":"What is the flagship product of Luminor Holdings?"}
+{"attribute":"flagship_product","control":true,"entity_id":"company-01","form":"paraphrase","kind":"answerable","question_id":"q000130","text":"Which product is Luminor Holdings best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-02","form":"direct","kind":"answerable","question_id":"q000131","text":"In what year was Corvane Holdings founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-02","form":"paraphrase","kind":"answerable","question_id":"q000132","text":"When was Corvane Holdings established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-02","form":"direct","kind":"answerable","question_id":"q000133","text":"Who is the chief executive of Corvane Holdings?"}
+{"attribute":"ceo","control":false,"entity_id":"company-02","form":"paraphrase","kind":"answerable","question_id":"q000134","text":"Who leads Corvane Holdings as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-02","form":"direct","kind":"answerable","question_id":"q000135","text":"Where is the headquarters of Corvane Holdings?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-02","form":"paraphrase","kind":"answerable","question_id":"q000136","text":"In which town is Corvane Holdings based?"}
+{"attribute":"employees","control":false,"entity_id":"company-02","form":"direct","kind":"answerable","question_id":"q000137","text":"How many employees does Corvane Holdings have?"}
+{"attribute":"employees","control":false,"entity_id":"company-02","form":"paraphrase","kind":"answerable","question_id":"q000138","text":"What is the workforce size of Corvane Holdings?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-02","form":"direct","kind":"answerable","question_id":"q000139","text":"What is the flagship product of Corvane Holdings?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-02","form":"paraphrase","kind":"answerable","question_id":"q000140","text":"Which product is Corvane Holdings best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-03","form":"direct","kind":"answerable","question_id":"q000141","text":"In what year was Brixton Ventures founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-03","form":"paraphrase","kind":"answerable","question_id":"q000142","text":"When was Brixton Ventures established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-03","form":"direct","kind":"answerable","question_id":"q000143","text":"Who is the chief executive of Brixton Ventures?"}
+{"attribute":"ceo","control":false,"entity_id":"company-03","form":"paraphrase","kind":"answerable","question_id":"q000144","text":"Who leads Brixton Ventures as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-03","form":"direct","kind":"answerable","question_id":"q000145","text":"Where is the headquarters of Brixton Ventures?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-03","form":"paraphrase","kind":"answerable","question_id":"q000146","text":"In which town is Brixton Ventures based?"}
+{"attribute":"employees","control":false,"entity_id":"company-03","form":"direct","kind":"answerable","question_id":"q000147","text":"How many employees does Brixton Ventures have?"}
+{"attribute":"employees","control":false,"entity_id":"company-03","form":"paraphrase","kind":"answerable","question_id":"q000148","text":"What is the workforce size of Brixton Ventures?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-03","form":"direct","kind":"answerable","question_id":"q000149","text":"What is the flagship product of Brixton Ventures?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-03","form":"paraphrase","kind":"answerable","question_id":"q000150","text":"Which product is Brixton Ventures best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-04","form":"direct","kind":"answerable","question_id":"q000151","text":"In what year was Halcyon Technologies founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-04","form":"paraphrase","kind":"answerable","question_id":"q000152","text":"When was Halcyon Technologies established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-04","form":"direct","kind":"answerable","question_id":"q000153","text":"Who is the chief executive of Halcyon Technologies?"}
+{"attribute":"ceo","control":false,"entity_id":"company-04","form":"paraphrase","kind":"answerable","question_id":"q000154","text":"Who leads Halcyon Technologies as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-04","form":"direct","kind":"answerable","question_id":"q000155","text":"Where is the headquarters of Halcyon Technologies?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-04","form":"paraphrase","kind":"answerable","question_id":"q000156","text":"In which town is Halcyon Technologies based?"}
+{"attribute":"employees","control":false,"entity_id":"company-04","form":"direct","kind":"answerable","question_id":"q000157","text":"How many employees does Halcyon Technologies have?"}
+{"attribute":"employees","control":false,"entity_id":"company-04","form":"paraphrase","kind":"answerable","question_id":"q000158","text":"What is the workforce size of Halcyon Technologies?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-04","form":"direct","kind":"answerable","question_id":"q000159","text":"What is the flagship product of Halcyon Technologies?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-04","form":"paraphrase","kind":"answerable","question_id":"q000160","text":"Which product is Halcyon Technologies best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-05","form":"direct","kind":"answerable","question_id":"q000161","text":"In what year was Astral Dynamics founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-05","form":"paraphrase","kind":"answerable","question_id":"q000162","text":"When was Astral Dynamics established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-05","form":"direct","kind":"answerable","question_id":"q000163","text":"Who is the chief executive of Astral Dynamics?"}
+{"attribute":"ceo","control":false,"entity_id":"company-05","form":"paraphrase","kind":"answerable","question_id":"q000164","text":"Who leads Astral Dynamics as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-05","form":"direct","kind":"answerable","question_id":"q000165","text":"Where is the headquarters of Astral Dynamics?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-05","form":"paraphrase","kind":"answerable","question_id":"q000166","text":"In which town is Astral Dynamics based?"}
+{"attribute":"employees","control":false,"entity_id":"company-05","form":"direct","kind":"answerable","question_id":"q000167","text":"How many employees does Astral Dynamics have?"}
+{"attribute":"employees","control":false,"entity_id":"company-05","form":"paraphrase","kind":"answerable","question_id":"q000168","text":"What is the workforce size of Astral Dynamics?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-05","form":"direct","kind":"answerable","question_id":"q000169","text":"What is the flagship product of Astral Dynamics?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-05","form":"paraphrase","kind":"answerable","question_id":"q000170","text":"Which product is Astral Dynamics best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-06","form":"direct","kind":"answerable","question_id":"q000171","text":"In what year was Ostara Systems founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-06","form":"paraphrase","kind":"answerable","question_id":"q000172","text":"When was Ostara Systems established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-06","form":"direct","kind":"answerable","question_id":"q000173","text":"Who is the chief executive of Ostara Systems?"}
+{"attribute":"ceo","control":false,"entity_id":"company-06","form":"paraphrase","kind":"answerable","question_id":"q000174","text":"Who leads Ostara Systems as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-06","form":"direct","kind":"answerable","question_id":"q000175","text":"Where is the headquarters of Ostara Systems?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-06","form":"paraphrase","kind":"answerable","question_id":"q000176","text":"In which town is Ostara Systems based?"}
+{"attribute":"employees","control":false,"entity_id":"company-06","form":"direct","kind":"answerable","question_id":"q000177","text":"How many employees does Ostara Systems have?"}
+{"attribute":"employees","control":false,"entity_id":"company-06","form":"paraphrase","kind":"answerable","question_id":"q000178","text":"What is the workforce size of Ostara Systems?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-06","form":"direct","kind":"answerable","question_id":"q000179","text":"What is the flagship product of Ostara Systems?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-06","form":"paraphrase","kind":"answerable","question_id":"q000180","text":"Which product is Ostara Systems best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-07","form":"direct","kind":"answerable","question_id":"q000181","text":"In what year was Torvian Labs founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-07","form":"paraphrase","kind":"answerable","question_id":"q000182","text":"When was Torvian Labs established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-07","form":"direct","kind":"answerable","question_id":"q000183","text":"Who is the chief executive of Torvian Labs?"}
+{"attribute":"ceo","control":false,"entity_id":"company-07","form":"paraphrase","kind":"answerable","question_id":"q000184","text":"Who leads Torvian Labs as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-07","form":"direct","kind":"answerable","question_id":"q000185","text":"Where is the headquarters of Torvian Labs?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-07","form":"paraphrase","kind":"answerable","question_id":"q000186","text":"In which town is Torvian Labs based?"}
+{"attribute":"employees","control":false,"entity_id":"company-07","form":"direct","kind":"answerable","question_id":"q000187","text":"How many employees does Torvian Labs have?"}
+{"attribute":"employees","control":false,"entity_id":"company-07","form":"paraphrase","kind":"answerable","question_id":"q000188","text":"What is the workforce size of Torvian Labs?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-07","form":"direct","kind":"answerable","question_id":"q000189","text":"What is the flagship product of Torvian Labs?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-07","form":"paraphrase","kind":"answerable","question_id":"q000190","text":"Which product is Torvian Labs best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-08","form":"direct","kind":"answerable","question_id":"q000191","text":"In what year was Veldara Solutions founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-08","form":"paraphrase","kind":"answerable","question_id":"q000192","text":"When was Veldara Solutions established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-08","form":"direct","kind":"answerable","question_id":"q000193","text":"Who is the chief executive of Veldara Solutions?"}
+{"attribute":"ceo","control":false,"entity_id":"company-08","form":"paraphrase","kind":"answerable","question_id":"q000194","text":"Who leads Veldara Solutions as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-08","form":"direct","kind":"answerable","question_id":"q000195","text":"Where is the headquarters of Veldara Solutions?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-08","form":"paraphrase","kind":"answerable","question_id":"q000196","text":"In which town is Veldara Solutions based?"}
+{"attribute":"employees","control":false,"entity_id":"company-08","form":"direct","kind":"answerable","question_id":"q000197","text":"How many employees does Veldara Solutions have?"}
+{"attribute":"employees","control":false,"entity_id":"company-08","form":"paraphrase","kind":"answerable","question_id":"q000198","text":"What is the workforce size of Veldara Solutions?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-08","form":"direct","kind":"answerable","question_id":"q000199","text":"What is the flagship product of Veldara Solutions?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-08","form":"paraphrase","kind":"answerable","question_id":"q000200","text":"Which product is Veldara Solutions best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-09","form":"direct","kind":"answerable","question_id":"q000201","text":"In what year was Ravelin Labs founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-09","form":"paraphrase","kind":"answerable","question_id":"q000202","text":"When was Ravelin Labs established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-09","form":"direct","kind":"answerable","question_id":"q000203","text":"Who is the chief executive of Ravelin Labs?"}
+{"attribute":"ceo","control":false,"entity_id":"company-09","form":"paraphrase","kind":"answerable","question_id":"q000204","text":"Who leads Ravelin Labs as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-09","form":"direct","kind":"answerable","question_id":"q000205","text":"Where is the headquarters of Ravelin Labs?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-09","form":"paraphrase","kind":"answerable","question_id":"q000206","text":"In which town is Ravelin Labs based?"}
+{"attribute":"employees","control":false,"entity_id":"company-09","form":"direct","kind":"answerable","question_id":"q000207","text":"How many employees does Ravelin Labs have?"}
+{"attribute":"employees","control":false,"entity_id":"company-09","form":"paraphrase","kind":"answerable","question_id":"q000208","text":"What is the workforce size of Ravelin Labs?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-09","form":"direct","kind":"answerable","question_id":"q000209","text":"What is the flagship product of Ravelin Labs?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-09","form":"paraphrase","kind":"answerable","question_id":"q000210","text":"Which product is Ravelin Labs best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-10","form":"direct","kind":"answerable","question_id":"q000211","text":"In what year was Quantel Dynamics founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-10","form":"paraphrase","kind":"answerable","question_id":"q000212","text":"When was Quantel Dynamics established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-10","form":"direct","kind":"answerable","question_id":"q000213","text":"Who is the chief executive of Quantel Dynamics?"}
+{"attribute":"ceo","control":false,"entity_id":"company-10","form":"paraphrase","kind":"answerable","question_id":"q000214","text":"Who leads Quantel Dynamics as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-10","form":"direct","kind":"answerable","question_id":"q000215","text":"Where is the headquarters of Quantel Dynamics?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-10","form":"paraphrase","kind":"answerable","question_id":"q000216","text":"In which town is Quantel Dynamics based?"}
+{"attribute":"employees","control":false,"entity_id":"company-10","form":"direct","kind":"answerable","question_id":"q000217","text":"How many employees does Quantel Dynamics have?"}
+{"attribute":"employees","control":false,"entity_id":"company-10","form":"paraphrase","kind":"answerable","question_id":"q000218","text":"What is the workforce size of Quantel Dynamics?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-10","form":"direct","kind":"answerable","question_id":"q000219","text":"What is the flagship product of Quantel Dynamics?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-10","form":"paraphrase","kind":"answerable","question_id":"q000220","text":"Which product is Quantel Dynamics best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-11","form":"direct","kind":"answerable","question_id":"q000221","text":"In what year was Nexmere Group founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-11","form":"paraphrase","kind":"answerable","question_id":"q000222","text":"When was Nexmere Group established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-11","form":"direct","kind":"answerable","question_id":"q000223","text":"Who is the chief executive of Nexmere Group?"}
+{"attribute":"ceo","control":false,"entity_id":"company-11","form":"paraphrase","kind":"answerable","question_id":"q000224","text":"Who leads Nexmere Group as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-11","form":"direct","kind":"answerable","question_id":"q000225","text":"Where is the headquarters of Nexmere Group?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-11","form":"paraphrase","kind":"answerable","question_id":"q000226","text":"In which town is Nexmere Group based?"}
+{"attribute":"employees","control":false,"entity_id":"company-11","form":"direct","kind":"answerable","question_id":"q000227","text":"How many employees does Nexmere Group have?"}
+{"attribute":"employees","control":false,"entity_id":"company-11","form":"paraphrase","kind":"answerable","question_id":"q000228","text":"What is the workforce size of Nexmere Group?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-11","form":"direct","kind":"answerable","question_id":"q000229","text":"What is the flagship product of Nexmere Group?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-11","form":"paraphrase","kind":"answerable","question_id":"q000230","text":"Which product is Nexmere Group best known for?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-12","form":"direct","kind":"answerable","question_id":"q000231","text":"In what year was Zorvane Works founded?"}
+{"attribute":"founded_year","control":false,"entity_id":"company-12","form":"paraphrase","kind":"answerable","question_id":"q000232","text":"When was Zorvane Works established?"}
+{"attribute":"ceo","control":false,"entity_id":"company-12","form":"direct","kind":"answerable","question_id":"q000233","text":"Who is the chief executive of Zorvane Works?"}
+{"attribute":"ceo","control":false,"entity_id":"company-12","form":"paraphrase","kind":"answerable","question_id":"q000234","text":"Who leads Zorvane Works as CEO?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-12","form":"direct","kind":"answerable","question_id":"q000235","text":"Where is the headquarters of Zorvane Works?"}
+{"attribute":"headquarters","control":false,"entity_id":"company-12","form":"paraphrase","kind":"answerable","question_id":"q000236","text":"In which town is Zorvane Works based?"}
+{"attribute":"employees","control":false,"entity_id":"company-12","form":"direct","kind":"answerable","question_id":"q000237","text":"How many employees does Zorvane Works have?"}
+{"attribute":"employees","control":false,"entity_id":"company-12","form":"paraphrase","kind":"answerable","question_id":"q000238","text":"What is the workforce size of Zorvane Works?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-12","form":"direct","kind":"answerable","question_id":"q000239","text":"What is the flagship product of Zorvane Works?"}
+{"attribute":"flagship_product","control":false,"entity_id":"company-12","form":"paraphrase","kind":"answerable","question_id":"q000240","text":"Which product is Zorvane Works best known for?"}
+{"attribute":"maker","control":true,"entity_id":"product-01","form":"direct","kind":"answerable","question_id":"q000241","text":"Who makes the Echo Fan?"}
+{"attribute":"maker","control":true,"entity_id":"product-01","form":"paraphrase","kind":"answerable","question_id":"q000242","text":"Which company produces the Echo Fan?"}
+{"attribute":"release_year","control":true,"entity_id":"product-01","form":"direct","kind":"answerable","question_id":"q000243","text":"In what year was the Echo Fan released?"}
+{"attribute":"release_year","control":true,"entity_id":"product-01","form":"paraphrase","kind":"answerable","question_id":"q000244","text":"When did the Echo Fan first come out?"}
+{"attribute":"weight_grams","control":true,"entity_id":"product-01","form":"direct","kind":"answerable","question_id":"q000245","text":"How much does the Echo Fan weigh?"}
+{"attribute":"weight_grams","control":true,"entity_id":"product-01","form":"paraphrase","kind":"answerable","question_id":"q000246","text":"What is the weight of the Echo Fan in grams?"}
+{"attribute":"battery_hours","control":true,"entity_id":"product-01","form":"direct","kind":"answerable","question_id":"q000247","text":"How long does the Echo Fan battery last on a single charge?"}
+{"attribute":"battery_hours","control":true,"entity_id":"product-01","form":"paraphrase","kind":"answerable","question_id":"q000248","text":"What is the battery life of the Echo Fan?"}
+{"attribute":"price_usd","control":true,"entity_id":"product-01","form":"direct","kind":"answerable","question_id":"q000249","text":"How much does the Echo Fan cost?"}
+{"attribute":"price_usd","control":true,"entity_id":"product-01","form":"paraphrase","kind":"answerable","question_id":"q000250","text":"What is the price of the Echo Fan in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-02","form":"direct","kind":"answerable","question_id":"q000251","text":"Who makes the Mistral Speaker?"}
+{"attribute":"maker","control":false,"entity_id":"product-02","form":"paraphrase","kind":"answerable","question_id":"q000252","text":"Which company produces the Mistral Speaker?"}
+{"attribute":"release_year","control":false,"entity_id":"product-02","form":"direct","kind":"answerable","question_id":"q000253","text":"In what year was the Mistral Speaker released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-02","form":"paraphrase","kind":"answerable","question_id":"q000254","text":"When did the Mistral Speaker first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-02","form":"direct","kind":"answerable","question_id":"q000255","text":"How much does the Mistral Speaker weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-02","form":"paraphrase","kind":"answerable","question_id":"q000256","text":"What is the weight of the Mistral Speaker in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-02","form":"direct","kind":"answerable","question_id":"q000257","text":"How long does the Mistral Speaker battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-02","form":"paraphrase","kind":"answerable","question_id":"q000258","text":"What is the battery life of the Mistral Speaker?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-02","form":"direct","kind":"answerable","question_id":"q000259","text":"How much does the Mistral Speaker cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-02","form":"paraphrase","kind":"answerable","question_id":"q000260","text":"What is the price of the Mistral Speaker in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-03","form":"direct","kind":"answerable","question_id":"q000261","text":"Who makes the Pulse Heater?"}
+{"attribute":"maker","control":false,"entity_id":"product-03","form":"paraphrase","kind":"answerable","question_id":"q000262","text":"Which company produces the Pulse Heater?"}
+{"attribute":"release_year","control":false,"entity_id":"product-03","form":"direct","kind":"answerable","question_id":"q000263","text":"In what year was the Pulse Heater released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-03","form":"paraphrase","kind":"answerable","question_id":"q000264","text":"When did the Pulse Heater first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-03","form":"direct","kind":"answerable","question_id":"q000265","text":"How much does the Pulse Heater weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-03","form":"paraphrase","kind":"answerable","question_id":"q000266","text":"What is the weight of the Pulse Heater in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-03","form":"direct","kind":"answerable","question_id":"q000267","text":"How long does the Pulse Heater battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-03","form":"paraphrase","kind":"answerable","question_id":"q000268","text":"What is the battery life of the Pulse Heater?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-03","form":"direct","kind":"answerable","question_id":"q000269","text":"How much does the Pulse Heater cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-03","form":"paraphrase","kind":"answerable","question_id":"q000270","text":"What is the price of the Pulse Heater in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-04","form":"direct","kind":"answerable","question_id":"q000271","text":"Who makes the Gale Sensor?"}
+{"attribute":"maker","control":false,"entity_id":"product-04","form":"paraphrase","kind":"answerable","question_id":"q000272","text":"Which company produces the Gale Sensor?"}
+{"attribute":"release_year","control":false,"entity_id":"product-04","form":"direct","kind":"answerable","question_id":"q000273","text":"In what year was the Gale Sensor released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-04","form":"paraphrase","kind":"answerable","question_id":"q000274","text":"When did the Gale Sensor first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-04","form":"direct","kind":"answerable","question_id":"q000275","text":"How much does the Gale Sensor weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-04","form":"paraphrase","kind":"answerable","question_id":"q000276","text":"What is the weight of the Gale Sensor in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-04","form":"direct","kind":"answerable","question_id":"q000277","text":"How long does the Gale Sensor battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-04","form":"paraphrase","kind":"answerable","question_id":"q000278","text":"What is the battery life of the Gale Sensor?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-04","form":"direct","kind":"answerable","question_id":"q000279","text":"How much does the Gale Sensor cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-04","form":"paraphrase","kind":"answerable","question_id":"q000280","text":"What is the price of the Gale Sensor in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-05","form":"direct","kind":"answerable","question_id":"q000281","text":"Who makes the Frost Kettle?"}
+{"attribute":"maker","control":false,"entity_id":"product-05","form":"paraphrase","kind":"answerable","question_id":"q000282","text":"Which company produces the Frost Kettle?"}
+{"attribute":"release_year","control":false,"entity_id":"product-05","form":"direct","kind":"answerable","question_id":"q000283","text":"In what year was the Frost Kettle released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-05","form":"paraphrase","kind":"answerable","question_id":"q000284","text":"When did the Frost Kettle first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-05","form":"direct","kind":"answerable","question_id":"q000285","text":"How much does the Frost Kettle weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-05","form":"paraphrase","kind":"answerable","question_id":"q000286","text":"What is the weight of the Frost Kettle in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-05","form":"direct","kind":"answerable","question_id":"q000287","text":"How long does the Frost Kettle battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-05","form":"paraphrase","kind":"answerable","question_id":"q000288","text":"What is the battery life of the Frost Kettle?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-05","form":"direct","kind":"answerable","question_id":"q000289","text":"How much does the Frost Kettle cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-05","form":"paraphrase","kind":"answerable","question_id":"q000290","text":"What is the price of the Frost Kettle in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-06","form":"direct","kind":"answerable","question_id":"q000291","text":"Who makes the Juniper Chair?"}
+{"attribute":"maker","control":false,"entity_id":"product-06","form":"paraphrase","kind":"answerable","question_id":"q000292","text":"Which company produces the Juniper Chair?"}
+{"attribute":"release_year","control":false,"entity_id":"product-06","form":"direct","kind":"answerable","question_id":"q000293","text":"In what year was the Juniper Chair released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-06","form":"paraphrase","kind":"answerable","question_id":"q000294","text":"When did the Juniper Chair first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-06","form":"direct","kind":"answerable","question_id":"q000295","text":"How much does the Juniper Chair weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-06","form":"paraphrase","kind":"answerable","question_id":"q000296","text":"What is the weight of the Juniper Chair in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-06","form":"direct","kind":"answerable","question_id":"q000297","text":"How long does the Juniper Chair battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-06","form":"paraphrase","kind":"answerable","question_id":"q000298","text":"What is the battery life of the Juniper Chair?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-06","form":"direct","kind":"answerable","question_id":"q000299","text":"How much does the Juniper Chair cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-06","form":"paraphrase","kind":"answerable","question_id":"q000300","text":"What is the price of the Juniper Chair in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-07","form":"direct","kind":"answerable","question_id":"q000301","text":"Who makes the Ion Lamp?"}
+{"attribute":"maker","control":false,"entity_id":"product-07","form":"paraphrase","kind":"answerable","question_id":"q000302","text":"Which company produces the Ion Lamp?"}
+{"attribute":"release_year","control":false,"entity_id":"product-07","form":"direct","kind":"answerable","question_id":"q000303","text":"In what year was the Ion Lamp released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-07","form":"paraphrase","kind":"answerable","question_id":"q000304","text":"When did the Ion Lamp first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-07","form":"direct","kind":"answerable","question_id":"q000305","text":"How much does the Ion Lamp weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-07","form":"paraphrase","kind":"answerable","question_id":"q000306","text":"What is the weight of the Ion Lamp in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-07","form":"direct","kind":"answerable","question_id":"q000307","text":"How long does the Ion Lamp battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-07","form":"paraphrase","kind":"answerable","question_id":"q000308","text":"What is the battery life of the Ion Lamp?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-07","form":"direct","kind":"answerable","question_id":"q000309","text":"How much does the Ion Lamp cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-07","form":"paraphrase","kind":"answerable","question_id":"q000310","text":"What is the price of the Ion Lamp in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-08","form":"direct","kind":"answerable","question_id":"q000311","text":"Who makes the Halo Watch?"}
+{"attribute":"maker","control":false,"entity_id":"product-08","form":"paraphrase","kind":"answerable","question_id":"q000312","text":"Which company produces the Halo Watch?"}
+{"attribute":"release_year","control":false,"entity_id":"product-08","form":"direct","kind":"answerable","question_id":"q000313","text":"In what year was the Halo Watch released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-08","form":"paraphrase","kind":"answerable","question_id":"q000314","text":"When did the Halo Watch first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-08","form":"direct","kind":"answerable","question_id":"q000315","text":"How much does the Halo Watch weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-08","form":"paraphrase","kind":"answerable","question_id":"q000316","text":"What is the weight of the Halo Watch in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-08","form":"direct","kind":"answerable","question_id":"q000317","text":"How long does the Halo Watch battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-08","form":"paraphrase","kind":"answerable","question_id":"q000318","text":"What is the battery life of the Halo Watch?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-08","form":"direct","kind":"answerable","question_id":"q000319","text":"How much does the Halo Watch cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-08","form":"paraphrase","kind":"answerable","question_id":"q000320","text":"What is the price of the Halo Watch in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-09","form":"direct","kind":"answerable","question_id":"q000321","text":"Who makes the Kite Mixer?"}
+{"attribute":"maker","control":false,"entity_id":"product-09","form":"paraphrase","kind":"answerable","question_id":"q000322","text":"Which company produces the Kite Mixer?"}
+{"attribute":"release_year","control":false,"entity_id":"product-09","form":"direct","kind":"answerable","question_id":"q000323","text":"In what year was the Kite Mixer released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-09","form":"paraphrase","kind":"answerable","question_id":"q000324","text":"When did the Kite Mixer first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-09","form":"direct","kind":"answerable","question_id":"q000325","text":"How much does the Kite Mixer weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-09","form":"paraphrase","kind":"answerable","question_id":"q000326","text":"What is the weight of the Kite Mixer in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-09","form":"direct","kind":"answerable","question_id":"q000327","text":"How long does the Kite Mixer battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-09","form":"paraphrase","kind":"answerable","question_id":"q000328","text":"What is the battery life of the Kite Mixer?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-09","form":"direct","kind":"answerable","question_id":"q000329","text":"How much does the Kite Mixer cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-09","form":"paraphrase","kind":"answerable","question_id":"q000330","text":"What is the price of the Kite Mixer in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-10","form":"direct","kind":"answerable","question_id":"q000331","text":"Who makes the Drift Pump?"}
+{"attribute":"maker","control":false,"entity_id":"product-10","form":"paraphrase","kind":"answerable","question_id":"q000332","text":"Which company produces the Drift Pump?"}
+{"attribute":"release_year","control":false,"entity_id":"product-10","form":"direct","kind":"answerable","question_id":"q000333","text":"In what year was the Drift Pump released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-10","form":"paraphrase","kind":"answerable","question_id":"q000334","text":"When did the Drift Pump first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-10","form":"direct","kind":"answerable","question_id":"q000335","text":"How much does the Drift Pump weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-10","form":"paraphrase","kind":"answerable","question_id":"q000336","text":"What is the weight of the Drift Pump in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-10","form":"direct","kind":"answerable","question_id":"q000337","text":"How long does the Drift Pump battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-10","form":"paraphrase","kind":"answerable","question_id":"q000338","text":"What is the battery life of the Drift Pump?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-10","form":"direct","kind":"answerable","question_id":"q000339","text":"How much does the Drift Pump cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-10","form":"paraphrase","kind":"answerable","question_id":"q000340","text":"What is the price of the Drift Pump in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-11","form":"direct","kind":"answerable","question_id":"q000341","text":"Who makes the Lumen Oven?"}
+{"attribute":"maker","control":false,"entity_id":"product-11","form":"paraphrase","kind":"answerable","question_id":"q000342","text":"Which company produces the Lumen Oven?"}
+{"attribute":"release_year","control":false,"entity_id":"product-11","form":"direct","kind":"answerable","question_id":"q000343","text":"In what year was the Lumen Oven released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-11","form":"paraphrase","kind":"answerable","question_id":"q000344","text":"When did the Lumen Oven first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-11","form":"direct","kind":"answerable","question_id":"q000345","text":"How much does the Lumen Oven weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-11","form":"paraphrase","kind":"answerable","question_id":"q000346","text":"What is the weight of the Lumen Oven in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-11","form":"direct","kind":"answerable","question_id":"q000347","text":"How long does the Lumen Oven battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-11","form":"paraphrase","kind":"answerable","question_id":"q000348","text":"What is the battery life of the Lumen Oven?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-11","form":"direct","kind":"answerable","question_id":"q000349","text":"How much does the Lumen Oven cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-11","form":"paraphrase","kind":"answerable","question_id":"q000350","text":"What is the price of the Lumen Oven in US dollars?"}
+{"attribute":"maker","control":false,"entity_id":"product-12","form":"direct","kind":"answerable","question_id":"q000351","text":"Who makes the Ember Radio?"}
+{"attribute":"maker","control":false,"entity_id":"product-12","form":"paraphrase","kind":"answerable","question_id":"q000352","text":"Which company produces the Ember Radio?"}
+{"attribute":"release_year","control":false,"entity_id":"product-12","form":"direct","kind":"answerable","question_id":"q000353","text":"In what year was the Ember Radio released?"}
+{"attribute":"release_year","control":false,"entity_id":"product-12","form":"paraphrase","kind":"answerable","question_id":"q000354","text":"When did the Ember Radio first come out?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-12","form":"direct","kind":"answerable","question_id":"q000355","text":"How much does the Ember Radio weigh?"}
+{"attribute":"weight_grams","control":false,"entity_id":"product-12","form":"paraphrase","kind":"answerable","question_id":"q000356","text":"What is the weight of the Ember Radio in grams?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-12","form":"direct","kind":"answerable","question_id":"q000357","text":"How long does the Ember Radio battery last on a single charge?"}
+{"attribute":"battery_hours","control":false,"entity_id":"product-12","form":"paraphrase","kind":"answerable","question_id":"q000358","text":"What is the battery life of the Ember Radio?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-12","form":"direct","kind":"answerable","question_id":"q000359","text":"How much does the Ember Radio cost?"}
+{"attribute":"price_usd","control":false,"entity_id":"product-12","form":"paraphrase","kind":"answerable","question_id":"q000360","text":"What is the price of the Ember Radio in US dollars?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-01","form":"direct","kind":"unanswerable","question_id":"q000361","text":"What is the average annual rainfall in Fernford?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-01","form":"paraphrase","kind":"unanswerable","question_id":"q000362","text":"How much rain does Fernford receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-02","form":"direct","kind":"unanswerable","question_id":"q000363","text":"What is the average annual rainfall in Keldcombe?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-02","form":"paraphrase","kind":"unanswerable","question_id":"q000364","text":"How much rain does Keldcombe receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-03","form":"direct","kind":"unanswerable","question_id":"q000365","text":"What is the average annual rainfall in Cedarby?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-03","form":"paraphrase","kind":"unanswerable","question_id":"q000366","text":"How much rain does Cedarby receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-04","form":"direct","kind":"unanswerable","question_id":"q000367","text":"What is the average annual rainfall in Birchbridge?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-04","form":"paraphrase","kind":"unanswerable","question_id":"q000368","text":"How much rain does Birchbridge receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-05","form":"direct","kind":"unanswerable","question_id":"q000369","text":"What is the average annual rainfall in Hazelford?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-05","form":"paraphrase","kind":"unanswerable","question_id":"q000370","text":"How much rain does Hazelford receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-06","form":"direct","kind":"unanswerable","question_id":"q000371","text":"What is the average annual rainfall in Hazelmouth?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-06","form":"paraphrase","kind":"unanswerable","question_id":"q000372","text":"How much rain does Hazelmouth receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-07","form":"direct","kind":"unanswerable","question_id":"q000373","text":"What is the average annual rainfall in Gorsemoor?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-07","form":"paraphrase","kind":"unanswerable","question_id":"q000374","text":"How much rain does Gorsemoor receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-08","form":"direct","kind":"unanswerable","question_id":"q000375","text":"What is the average annual rainfall in Inverstead?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-08","form":"paraphrase","kind":"unanswerable","question_id":"q000376","text":"How much rain does Inverstead receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-09","form":"direct","kind":"unanswerable","question_id":"q000377","text":"What is the average annual rainfall in Elkmouth?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-09","form":"paraphrase","kind":"unanswerable","question_id":"q000378","text":"How much rain does Elkmouth receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-10","form":"direct","kind":"unanswerable","question_id":"q000379","text":"What is the average annual rainfall in Millwick?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-10","form":"paraphrase","kind":"unanswerable","question_id":"q000380","text":"How much rain does Millwick receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-11","form":"direct","kind":"unanswerable","question_id":"q000381","text":"What is the average annual rainfall in Alderby?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-11","form":"paraphrase","kind":"unanswerable","question_id":"q000382","text":"How much rain does Alderby receive in an average year?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-12","form":"direct","kind":"unanswerable","question_id":"q000383","text":"What is the average annual rainfall in Fernhaven?"}
+{"attribute":"annual_rainfall_mm","control":false,"entity_id":"town-12","form":"paraphrase","kind":"unanswerable","question_id":"q000384","text":"How much rain does Fernhaven receive in an average year?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-01","form":"direct","kind":"unanswerable","question_id":"q000385","text":"What is the stock ticker symbol of Luminor Holdings?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-01","form":"paraphrase","kind":"unanswerable","question_id":"q000386","text":"Under what ticker symbol does Luminor Holdings trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-02","form":"direct","kind":"unanswerable","question_id":"q000387","text":"What is the stock ticker symbol of Corvane Holdings?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-02","form":"paraphrase","kind":"unanswerable","question_id":"q000388","text":"Under what ticker symbol does Corvane Holdings trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-03","form":"direct","kind":"unanswerable","question_id":"q000389","text":"What is the stock ticker symbol of Brixton Ventures?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-03","form":"paraphrase","kind":"unanswerable","question_id":"q000390","text":"Under what ticker symbol does Brixton Ventures trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-04","form":"direct","kind":"unanswerable","question_id":"q000391","text":"What is the stock ticker symbol of Halcyon Technologies?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-04","form":"paraphrase","kind":"unanswerable","question_id":"q000392","text":"Under what ticker symbol does Halcyon Technologies trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-05","form":"direct","kind":"unanswerable","question_id":"q000393","text":"What is the stock ticker symbol of Astral Dynamics?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-05","form":"paraphrase","kind":"unanswerable","question_id":"q000394","text":"Under what ticker symbol does Astral Dynamics trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-06","form":"direct","kind":"unanswerable","question_id":"q000395","text":"What is the stock ticker symbol of Ostara Systems?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-06","form":"paraphrase","kind":"unanswerable","question_id":"q000396","text":"Under what ticker symbol does Ostara Systems trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-07","form":"direct","kind":"unanswerable","question_id":"q000397","text":"What is the stock ticker symbol of Torvian Labs?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-07","form":"paraphrase","kind":"unanswerable","question_id":"q000398","text":"Under what ticker symbol does Torvian Labs trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-08","form":"direct","kind":"unanswerable","question_id":"q000399","text":"What is the stock ticker symbol of Veldara Solutions?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-08","form":"paraphrase","kind":"unanswerable","question_id":"q000400","text":"Under what ticker symbol does Veldara Solutions trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-09","form":"direct","kind":"unanswerable","question_id":"q000401","text":"What is the stock ticker symbol of Ravelin Labs?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-09","form":"paraphrase","kind":"unanswerable","question_id":"q000402","text":"Under what ticker symbol does Ravelin Labs trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-10","form":"direct","kind":"unanswerable","question_id":"q000403","text":"What is the stock ticker symbol of Quantel Dynamics?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-10","form":"paraphrase","kind":"unanswerable","question_id":"q000404","text":"Under what ticker symbol does Quantel Dynamics trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-11","form":"direct","kind":"unanswerable","question_id":"q000405","text":"What is the stock ticker symbol of Nexmere Group?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-11","form":"paraphrase","kind":"unanswerable","question_id":"q000406","text":"Under what ticker symbol does Nexmere Group trade?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-12","form":"direct","kind":"unanswerable","question_id":"q000407","text":"What is the stock ticker symbol of Zorvane Works?"}
+{"attribute":"stock_ticker","control":false,"entity_id":"company-12","form":"paraphrase","kind":"unanswerable","question_id":"q000408","text":"Under what ticker symbol does Zorvane Works trade?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-01","form":"direct","kind":"unanswerable","question_id":"q000409","text":"How many months of warranty does the Echo Fan carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-01","form":"paraphrase","kind":"unanswerable","question_id":"q000410","text":"What warranty period covers the Echo Fan?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-02","form":"direct","kind":"unanswerable","question_id":"q000411","text":"How many months of warranty does the Mistral Speaker carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-02","form":"paraphrase","kind":"unanswerable","question_id":"q000412","text":"What warranty period covers the Mistral Speaker?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-03","form":"direct","kind":"unanswerable","question_id":"q000413","text":"How many months of warranty does the Pulse Heater carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-03","form":"paraphrase","kind":"unanswerable","question_id":"q000414","text":"What warranty period covers the Pulse Heater?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-04","form":"direct","kind":"unanswerable","question_id":"q000415","text":"How many months of warranty does the Gale Sensor carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-04","form":"paraphrase","kind":"unanswerable","question_id":"q000416","text":"What warranty period covers the Gale Sensor?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-05","form":"direct","kind":"unanswerable","question_id":"q000417","text":"How many months of warranty does the Frost Kettle carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-05","form":"paraphrase","kind":"unanswerable","question_id":"q000418","text":"What warranty period covers the Frost Kettle?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-06","form":"direct","kind":"unanswerable","question_id":"q000419","text":"How many months of warranty does the Juniper Chair carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-06","form":"paraphrase","kind":"unanswerable","question_id":"q000420","text":"What warranty period covers the Juniper Chair?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-07","form":"direct","kind":"unanswerable","question_id":"q000421","text":"How many months of warranty does the Ion Lamp carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-07","form":"paraphrase","kind":"unanswerable","question_id":"q000422","text":"What warranty period covers the Ion Lamp?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-08","form":"direct","kind":"unanswerable","question_id":"q000423","text":"How many months of warranty does the Halo Watch carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-08","form":"paraphrase","kind":"unanswerable","question_id":"q000424","text":"What warranty period covers the Halo Watch?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-09","form":"direct","kind":"unanswerable","question_id":"q000425","text":"How many months of warranty does the Kite Mixer carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-09","form":"paraphrase","kind":"unanswerable","question_id":"q000426","text":"What warranty period covers the Kite Mixer?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-10","form":"direct","kind":"unanswerable","question_id":"q000427","text":"How many months of warranty does the Drift Pump carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-10","form":"paraphrase","kind":"unanswerable","question_id":"q000428","text":"What warranty period covers the Drift Pump?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-11","form":"direct","kind":"unanswerable","question_id":"q000429","text":"How many months of warranty does the Lumen Oven carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-11","form":"paraphrase","kind":"unanswerable","question_id":"q000430","text":"What warranty period covers the Lumen Oven?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-12","form":"direct","kind":"unanswerable","question_id":"q000431","text":"How many months of warranty does the Ember Radio carry?"}
+{"attribute":"warranty_months","control":false,"entity_id":"product-12","form":"paraphrase","kind":"unanswerable","question_id":"q000432","text":"What warranty period covers the Ember Radio?"}

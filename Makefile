@@ -1,7 +1,7 @@
 VENV := .venv
 PY := $(VENV)/bin/python
 
-.PHONY: setup test lint typecheck
+.PHONY: setup test lint typecheck corpus
 
 setup:
 	python3.12 -m venv $(VENV)
@@ -16,3 +16,7 @@ lint:
 
 typecheck:
 	$(VENV)/bin/mypy src
+
+corpus:
+	$(PY) -m eval_gated_rag.corpus build
+	$(PY) -m eval_gated_rag.corpus verify
