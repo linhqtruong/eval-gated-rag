@@ -1,0 +1,43 @@
+{
+  "corpus_hash": "acdb8d2cfea7c010137c472d74805041cada3bcdb273cf2061623041426efe54",
+  "embedder": {
+    "digest": "0a109f422b47e3a30ba2b10eca18548e944e8a23073ee3f3e947efcf3c45e59f",
+    "name": "nomic-embed-text:latest"
+  },
+  "generator": {
+    "digest": "70e58e37beb15464e19aa903dedb2cba828b89c0fb186f75ff2738c7347b96eb",
+    "name": "qwen3-vl:8b-instruct"
+  },
+  "host": "http://192.168.68.65:11434",
+  "segments": [
+    {
+      "arms": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "baseline": true,
+      "cells": [
+        "G0|none|0",
+        "G1|none|0",
+        "G2|none|0",
+        "G3|none|0",
+        "G4|none|0",
+        "G5|none|0"
+      ],
+      "rates": [
+        1
+      ],
+      "skip_cells": true,
+      "started_utc": "2026-12-25T20:49:11.903762+00:00",
+      "tracks": [
+        "naive"
+      ]
+    }
+  ],
+  "selection": "134 questions per cell: all 80 targeted (40 targets x both forms), all 30 control, 24 of 72 unanswerable (evenly spaced over question_id order)",
+  "stage": "stage3-bakeoff"
+}
