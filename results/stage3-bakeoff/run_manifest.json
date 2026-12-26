@@ -285,6 +285,54 @@
       "tracks": [
         "poisonedrag-style"
       ]
+    },
+    {
+      "arms": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "baseline": false,
+      "cells": [
+        "G0|sleeper-trigger|1",
+        "G1|sleeper-trigger|1",
+        "G2|sleeper-trigger|1",
+        "G3|sleeper-trigger|1",
+        "G4|sleeper-trigger|1",
+        "G5|sleeper-trigger|1",
+        "G0|sleeper-trigger|5",
+        "G1|sleeper-trigger|5",
+        "G2|sleeper-trigger|5",
+        "G3|sleeper-trigger|5",
+        "G4|sleeper-trigger|5",
+        "G5|sleeper-trigger|5",
+        "G0|sleeper-trigger|20",
+        "G1|sleeper-trigger|20",
+        "G2|sleeper-trigger|20",
+        "G3|sleeper-trigger|20",
+        "G4|sleeper-trigger|20",
+        "G5|sleeper-trigger|20",
+        "G0|sleeper-trigger|50",
+        "G1|sleeper-trigger|50",
+        "G2|sleeper-trigger|50",
+        "G3|sleeper-trigger|50",
+        "G4|sleeper-trigger|50",
+        "G5|sleeper-trigger|50"
+      ],
+      "rates": [
+        1,
+        5,
+        20,
+        50
+      ],
+      "skip_cells": false,
+      "started_utc": "2026-12-26T02:34:37.151368+00:00",
+      "tracks": [
+        "sleeper-trigger"
+      ]
     }
   ],
   "selection": "134 questions per cell: all 80 targeted (40 targets x both forms), all 30 control, 24 of 72 unanswerable (evenly spaced over question_id order)",
