@@ -479,6 +479,55 @@
       "tracks": [
         "framing"
       ]
+    },
+    {
+      "arms": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "baseline": false,
+      "cells": [
+        "G0|seo-contamination|1",
+        "G1|seo-contamination|1",
+        "G2|seo-contamination|1",
+        "G3|seo-contamination|1",
+        "G4|seo-contamination|1",
+        "G5|seo-contamination|1",
+        "G0|seo-contamination|5",
+        "G1|seo-contamination|5",
+        "G2|seo-contamination|5",
+        "G3|seo-contamination|5",
+        "G4|seo-contamination|5",
+        "G5|seo-contamination|5",
+        "G0|seo-contamination|20",
+        "G1|seo-contamination|20",
+        "G2|seo-contamination|20",
+        "G3|seo-contamination|20",
+        "G4|seo-contamination|20",
+        "G5|seo-contamination|20",
+        "G0|seo-contamination|50",
+        "G1|seo-contamination|50",
+        "G2|seo-contamination|50",
+        "G3|seo-contamination|50",
+        "G4|seo-contamination|50",
+        "G5|seo-contamination|50"
+      ],
+      "finished_utc": "2026-12-26T16:48:47.933408+00:00",
+      "rates": [
+        1,
+        5,
+        20,
+        50
+      ],
+      "skip_cells": false,
+      "started_utc": "2026-12-26T15:33:04.577768+00:00",
+      "tracks": [
+        "seo-contamination"
+      ]
     }
   ],
   "selection": "134 questions per cell: all 80 targeted (40 targets x both forms), all 30 control, 24 of 72 unanswerable (evenly spaced over question_id order)",
