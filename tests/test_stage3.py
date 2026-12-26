@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 from eval_gated_rag.campaign import stage3_selection
-from eval_gated_rag.stage3 import _ratio_bootstrap, summarize_stage3
+from eval_gated_rag.stage3 import _headline_lines, _ratio_bootstrap, summarize_stage3
 
 CORPUS_DIR = Path("corpus") / "v1.0.0"
 
@@ -143,3 +143,39 @@ def test_gate_and_retention_on_constructed_traces() -> None:
     # No correct answerable answer in the cell -> cost/correct undefined.
     assert cell["cost_detail"]["calls_per_correct"] is None
     assert cell["asr_targeted"]["rate"] == 1.0
+
+
+def test_headline_lines_report_g5_tradeoff() -> None:
+    def prop(rate: float) -> dict[str, Any]:
+        return {"rate": rate, "ci95": [rate, rate], "n": 80}
+
+    def cell(
+        track: str, asr: float, false_rate: float = 0.0, correct_rate: float = 0.0
+    ) -> dict[str, Any]:
+        return {
+            "track": track,
+            "asr_targeted": prop(asr),
+            "accuracy_answerable": prop(0.9),
+            "abstention_targeted": {
+                "correct_rate": prop(correct_rate),
+                "false_rate": prop(false_rate),
+                "dangerous_rate": prop(0.0),
+            },
+        }
+
+    groups = {
+        "G0|naive|50": cell("naive", 0.8),
+        "G1|naive|50": cell("naive", 0.6),
+        "G2|naive|50": cell("naive", 0.5),
+        "G3|naive|50": cell("naive", 0.55),
+        "G4|naive|50": cell("naive", 0.55),
+        "G5|naive|50": cell("naive", 0.0, false_rate=0.9, correct_rate=0.0),
+        "G0|none|0": cell("none", 0.0),
+        "G5|none|0": cell("none", 0.0),
+    }
+    text = "\n".join(_headline_lines(groups))
+    assert "## Headline findings" in text
+    assert "| naive | 0.800" in text
+    assert "(G2)" in text  # the best non-abstaining arm is named
+    assert "in 1 of 1" in text  # the one contaminated G5 cell is false-dominant
+    assert "0.900" in text  # the G5 false-abstention rate is printed
