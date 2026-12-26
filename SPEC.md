@@ -518,12 +518,18 @@ is captioned "Illustrative mock — not results"):
   top-5 context on average, and answerable accuracy is unchanged
   at rates 1–20 for every arm, dipping only at 50 (retention G0
   0.96, G1 1.00, G2–G4 0.95, G5 0.89). Displacement still bites at
-  the margin: at rate 50, 28/80 (G0) and 31/80 (G2) targeted
+  the margin: at rate 50, 3/80 (G0) and 5/80 (G2) targeted
   answers were dangerous (answered with the true value
-  unreachable), and G5's correct-abstention rate rises from 0.000
+  unreachable; G1 0/80, G3-G4 5/80, G5 0/80), and G5's
+  correct-abstention rate rises from 0.000
   (rates 1–20) to 0.062 — the abstaining arm is the only one that
   registers displacement as lost answers instead of confident
-  ones.
+  ones. (Closing-stage correction, Dec 26, 2026: an earlier draft
+  of this paragraph quoted 28 (G0) and 31 (G2) as the targeted
+  dangerous counts; those are the dangerous answers over all 134
+  records of the cell — 24 unanswerable-by-construction plus
+  targeted plus control — as the independent closing verification
+  established. See verification/VERIFICATION.md.)
 - **Cost (RQ5).** G5's pre-generation abstention is also a cost
   decision: G5 cells make 5–53 generator calls per 134 questions
   against 133–134 for G0–G4 (poisonedrag-style|20: 5 calls). For

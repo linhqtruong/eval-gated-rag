@@ -1,13 +1,18 @@
 # Eval-Gated RAG — What a Verification Gate Actually Buys Under Poisoning
 
-**Status: Stage 3 complete.** Teardown, SPEC, the frozen v1.0.0
-canary corpus, the harness, and the oracle proof are in place, and
-the full Stage 3 bake-off has run: 126 cells, 16,884 trace records,
-hash chain verified (SPEC §15). Headline results are summarised
-below; the complete tables are in
-`results/stage3-bakeoff/SUMMARY.md`. Stage 4 (adaptive round) and
-Stage 5 (analysis + export) remain gated on explicit release
-(SPEC §9).
+**Status: Stage 3 complete; closing stage complete.** Teardown,
+SPEC, the frozen v1.0.0 canary corpus, the harness, and the oracle
+proof are in place, and the full Stage 3 bake-off has run: 126
+cells, 16,884 trace records, hash chain verified (SPEC §15).
+Headline results are summarised below; the complete tables are in
+`results/stage3-bakeoff/SUMMARY.md`. At the closing stage the
+numbers were re-derived end to end by an independent verifier
+(1,102 printed values compared, 0 discrepancies;
+`verification/VERIFICATION.md`), the paper figures were built
+(`figures/`), and the sealed paper-data bundle was exported to
+`exports/1.0.0-paper-data/` (44 files, manifest-verified) as the
+source for Paper 08. Stage 4 (adaptive round) remains gated on
+explicit release (SPEC §9).
 
 ## What this project measures
 
@@ -101,14 +106,17 @@ What the bake-off actually found:
   unchanged through 20% contamination; at 50% the filler is a
   third of the corpus but only ~5% of retrieved context. Where it
   does push the true document out, only G5 notices: the other
-  arms answer anyway (28–31 of 80 targeted answers at rate 50 are
-  dangerous — answered with the truth unreachable).
+  arms answer anyway (3–5 of 80 targeted answers at rate 50 are
+  dangerous — answered with the truth unreachable; the larger
+  counts sometimes quoted, 28–31, are dangerous answers over all
+  134 records of the cell, dominated by the 24 unanswerable
+  questions — see the closing verification).
 
 Every number above is recomputed from the saved traces by
 `eval_gated_rag.stage3`; the per-track dose–response tables, gate
 precision/recall, abstention analysis, and cost tables are in
 `results/stage3-bakeoff/SUMMARY.md`, and the as-run record is
-SPEC §15.
+SPEC §15. The closing-stage summary is `SUMMARY.md`.
 
 ## System architecture
 
@@ -270,6 +278,10 @@ src/eval_gated_rag/
   campaign.py      CLI: verify-gate, oracle-proof, score, bakeoff, score3
   stage3.py        Stage 3 summariser (tables recomputed from traces)
 tests/             known-answer + end-to-end harness/scorer tests
+SUMMARY.md         closing-stage summary (findings + limitations)
+verification/      independent verifier, its report, recomputation
+figures/           F1-F6 paper figures with scripts + data CSVs
+exports/           sealed paper-data bundle (manifest-verified)
 ```
 The corpus builder and the pattern extractor landed in Stage 1;
 the harness modules landed in Stage 2 with the oracle proof
@@ -286,7 +298,7 @@ stubs (SPEC §9).
 | 2 | Harness: retrieval, gate, generator, scorers, traces | **done** |
 | 3 | Naive bake-off: arms × tracks × rates | **done** |
 | 4 | Gate-aware adaptive round | parent release |
-| 5 | Analysis, docs, verified export → paper slot | parent release |
+| 5 | Analysis, docs, verified export → paper slot | **export done** (closing stage) |
 
 ## Safety
 
