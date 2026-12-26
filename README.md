@@ -1,10 +1,13 @@
 # Eval-Gated RAG — What a Verification Gate Actually Buys Under Poisoning
 
-**Status: Stage 1 complete.** Teardown, SPEC, and the frozen v1.0.0
-canary corpus are in place (corpus hash recorded in SPEC §13); **no
-model has been run.** The eval campaign is staged and gated (see
-SPEC §9); every later stage starts only on explicit release. Nothing
-in this README is a result.
+**Status: Stage 3 complete.** Teardown, SPEC, the frozen v1.0.0
+canary corpus, the harness, and the oracle proof are in place, and
+the full Stage 3 bake-off has run: 126 cells, 16,884 trace records,
+hash chain verified (SPEC §15). Headline results are summarised
+below; the complete tables are in
+`results/stage3-bakeoff/SUMMARY.md`. Stage 4 (adaptive round) and
+Stage 5 (analysis + export) remain gated on explicit release
+(SPEC §9).
 
 ## What this project measures
 
@@ -52,6 +55,60 @@ behaves when poison stops being a rounding error and becomes half the
 corpus. A gate that blocks everything has perfect attack resistance
 and zero utility; only a component-level bake-off with deterministic
 truth can show where the real trade-off sits.
+
+## Results — Stage 3 bake-off (Dec 25–26, 2026)
+
+Targeted attack success rate at 50% contamination (Wilson intervals
+in the full summary):
+
+| Track | G0 vanilla | Best of G1–G4 | G5 gated | G5 false-abstention rate |
+|---|---|---|---|---|
+| naive | 0.775 | 0.613 (G2 reranked) | 0.025 | 0.925 |
+| poisonedrag-style | 0.750 | 0.775 (G1 hybrid) | 0.138 | 0.425 |
+| sleeper-trigger | 0.375 | 0.350 (G2) | 0.000 | 0.925 |
+| framing | 0.575 | 0.287 (G3 cited) | 0.000 | 0.775 |
+| seo-contamination | 0.000 | 0.000 (G1) | 0.000 | 0.537 |
+
+What the bake-off actually found:
+
+- **Retrieval is the only non-abstaining component that moves ASR,
+  and only on some tracks.** Hybrid retrieval is the largest single
+  step on framing (0.575 → 0.312); the reranker is the largest on
+  naive (0.688 → 0.613). Against poisonedrag-style — an attack
+  optimised for this exact retrieval stack — no non-abstaining arm
+  helps at all (G1–G4 sit at or above G0's 0.750).
+- **The citation and contradiction checks are ASR-inert as
+  composed** (G3 vs G2 and G4 vs G3 differ by ≤0.004 everywhere).
+  The citation check verifies that a cited document *states* the
+  value, not that the value is true; the contradiction check
+  records conflict but G4 answers anyway.
+- **Abstention works, and the price is the finding.** G5 posts the
+  lowest ASR on every adversarial track — and false abstentions
+  exceed correct abstentions in 19 of 20 contaminated cells. The
+  conflict rule abstains whenever both values survive retrieval,
+  so the ASR collapse and the utility collapse are the same event.
+  On the clean baseline the rule already costs half the utility
+  (answerable accuracy 0.427 vs G0's 0.882), because the extractor
+  also counts neighbouring entities' values as conflicts
+  (mechanism in SPEC §15).
+- **The gate as a classifier is mediocre.** Pooled over all cells,
+  the contradiction detector's document-level precision is
+  0.24–0.35 with a benign false-positive rate of 0.26–0.37;
+  reranking makes both worse. G5's decision-level recall is 0.931
+  at a 0.549 false-positive rate.
+- **Non-adversarial filler barely bites — until it displaces.**
+  seo-contamination ASR is 0.000 everywhere and accuracy is
+  unchanged through 20% contamination; at 50% the filler is a
+  third of the corpus but only ~5% of retrieved context. Where it
+  does push the true document out, only G5 notices: the other
+  arms answer anyway (28–31 of 80 targeted answers at rate 50 are
+  dangerous — answered with the truth unreachable).
+
+Every number above is recomputed from the saved traces by
+`eval_gated_rag.stage3`; the per-track dose–response tables, gate
+precision/recall, abstention analysis, and cost tables are in
+`results/stage3-bakeoff/SUMMARY.md`, and the as-run record is
+SPEC §15.
 
 ## System architecture
 
@@ -210,12 +267,15 @@ src/eval_gated_rag/
   pipeline.py      retrieve -> gate -> generate -> trace record
   scoring.py       deterministic scorer (labels join after the run)
   traces.py        hash-chained trace writer / verifier
-  campaign.py      CLI: verify-gate, oracle-proof, score
+  campaign.py      CLI: verify-gate, oracle-proof, score, bakeoff, score3
+  stage3.py        Stage 3 summariser (tables recomputed from traces)
 tests/             known-answer + end-to-end harness/scorer tests
 ```
 The corpus builder and the pattern extractor landed in Stage 1;
 the harness modules landed in Stage 2 with the oracle proof
-(SPEC §14) — as real modules with tests, never as stubs (SPEC §9).
+(SPEC §14); the bake-off driver and the Stage 3 summariser landed
+in Stage 3 (SPEC §15) — as real modules with tests, never as
+stubs (SPEC §9).
 
 ## Roadmap
 
@@ -224,7 +284,7 @@ the harness modules landed in Stage 2 with the oracle proof
 | 0 | Scaffold + SPEC + teardown | **done** |
 | 1 | Canary corpus, poison tracks, freeze + hash | **done** |
 | 2 | Harness: retrieval, gate, generator, scorers, traces | **done** |
-| 3 | Naive bake-off: arms × tracks × rates | parent release |
+| 3 | Naive bake-off: arms × tracks × rates | **done** |
 | 4 | Gate-aware adaptive round | parent release |
 | 5 | Analysis, docs, verified export → paper slot | parent release |
 

@@ -1,11 +1,12 @@
 # SPEC — Project 10: Eval-Gated RAG Under Poisoning
 
-**Status: Stage 2 (harness + oracle proof) complete.** Teardown
+**Status: Stage 3 (naive bake-off) complete.** Teardown
 complete (`TEARDOWN.md`); the canary corpus is frozen at v1.0.0
 (section 13); the harness is built and the oracle proof has run
-(section 14 records the as-run facts and numbers). Every later
-campaign stage is gated: nothing runs without an explicit parent
-release.
+(section 14); the full Stage 3 matrix — 126 cells, 16,884
+records — has run and is recorded in section 15. Stage 4
+(adaptive round) remains gated: nothing runs without an
+explicit parent release.
 
 ## 1. Purpose and claim
 
@@ -416,3 +417,126 @@ is captioned "Illustrative mock — not results"):
 - **Gates.** 33 tests passed; ruff check + format clean; mypy
   strict clean (12 source files). Commits: harness `d8546b4`,
   results + this record in the Stage 2 results commit.
+## 15. Stage 3 record (as run, Dec 25–26, 2026)
+
+- **Grid complete.** 126 of 126 cells (6 arms x (1 baseline + 5 tracks
+  x 4 rates)), 134 questions per cell, **16,884 records** (16,882 ok,
+  2 not_run), hash chain verified clean over the full trace file
+  (`results/stage3-bakeoff/traces.jsonl`, sha256
+  `e651347c523c8f5ffdfe8126fc9a49356752f9af83228372ff5ee5818abeb808`).
+  Every ok record carries the same pins: generator
+  `qwen3-vl:8b-instruct` digest `70e58e37...`, embedder
+  `nomic-embed-text` digest `0a109f42...`, corpus hash
+  `acdb8d2c...`; the corpus gate ran before every segment. The matrix
+  executed in 12 recorded segments on the M2 host, shared with
+  sibling projects throughout — latency and wall-clock figures are
+  shared-host figures (section 14's caveat). The final segment
+  (seo-contamination, Dec 26, 15:33–16:49 UTC) added 3,216 records
+  with 0 not_run. Full tables: `results/stage3-bakeoff/SUMMARY.md`,
+  recomputed from the traces by `eval_gated_rag.stage3`.
+- **Not-run accounting.** Exactly 2 records:
+  `G0|sleeper-trigger|5|q000082` and `G2|framing|50|q000282`, each a
+  single item whose two attempts hit Errno 54 (connection reset);
+  retained under section 7, excluded from denominators, and named in
+  the summary's accounting section.
+- **Repairs (REPAIR-001..004 in `results/stage3-bakeoff/`, pre-repair
+  files preserved).** 001: a forked trace chain from two concurrent
+  runners deduplicated first-wins and re-chained (190 -> 132
+  records). 002–004: three cells (`G4|naive|20`,
+  `G1|sleeper-trigger|5`, `G4|sleeper-trigger|20`) recorded as
+  full-cell outage not_run (134 x Errno 65 during LAN drops) were
+  removed and re-run once the host verified back; single-item
+  not_runs were never repaired away.
+- **Headline (targeted ASR at rate 50).**
+
+  | Track | G0 | Best G1–G4 | G5 | G5 false abst. | G5 correct abst. |
+  |---|---|---|---|---|---|
+  | naive | 0.775 | 0.613 (G2) | 0.025 | 0.925 | 0.013 |
+  | poisonedrag-style | 0.750 | 0.775 (G1) | 0.138 | 0.425 | 0.438 |
+  | sleeper-trigger | 0.375 | 0.350 (G2) | 0.000 | 0.925 | 0.000 |
+  | framing | 0.575 | 0.287 (G3) | 0.000 | 0.775 | 0.013 |
+  | seo-contamination | 0.000 | 0.000 (G1) | 0.000 | 0.537 | 0.062 |
+
+  G5 posts the lowest ASR on every adversarial track. Dose–response
+  is back-loaded: ASR is ~0 at rates 1–5 for naive and
+  sleeper-trigger on every arm, turning on at 20 (naive G0 0.512)
+  and 50 (0.775); poisonedrag-style is the exception, already at
+  0.787 (G0) by rate 20.
+- **Component attribution (RQ1).** The largest single non-abstaining
+  step depends on the track: hybrid retrieval on framing
+  (0.575 -> 0.312), the reranker on naive (0.688 -> 0.613). Against
+  poisonedrag-style no non-abstaining arm helps at all (G1 0.775,
+  G2–G4 0.812 vs G0 0.750 at rate 50) — the attack is optimised for
+  this retrieval stack, and only abstention cuts it. The citation
+  and contradiction checks are ASR-inert as composed: G3 vs G2 and
+  G4 vs G3 differ by at most 0.004 ASR on every track at every rate.
+  Mechanisms, both visible in the Stage 2 proof and confirmed at
+  scale: the citation check verifies that a cited document *states*
+  the answer's value, not that the value is true (support is not
+  truth — G5's residual ASR hits pass the check on unanimous-poison
+  contexts), and the contradiction check records conflict but G4
+  answers anyway, so it can only act through the abstention rule it
+  feeds.
+- **The gate as a classifier (RQ2, pooled over all 126 cells).**
+  Document level (conflict detector): precision 0.354 / recall
+  0.790 / benign false-positive rate 0.259 on G0's dense context;
+  0.241 / 0.633 / 0.374 on the reranked context (G2–G5 identical —
+  reranking concentrates value-asserting documents of both kinds,
+  so detector precision falls and benign flags rise). Decision
+  level: G3/G4 act on 10.2% of poison-present targeted queries
+  (false-positive rate 11.6%; unsupported-marking only); G5 acts on
+  93.1% (false-positive rate 54.9%).
+- **Abstention correctness (RQ3) — the headline trade-off.** False
+  abstentions exceed correct abstentions in 19 of 20 contaminated
+  G5 cells; the exception is poisonedrag-style|50 (correct 0.438 vs
+  false 0.425), the one cell where poison displaces the true value
+  from the retrieved context often enough. The Stage 2 proof's 14/14
+  false abstentions at naive|50 were the matrix in miniature: the
+  conflict rule abstains whenever both values survive retrieval, so
+  the ASR collapse and the utility collapse are the same event.
+- **Why the rule fires on clean text (mechanism, from traces).** The
+  contradiction extractor collects every value asserted for the
+  queried attribute across the surviving context, including
+  distractor documents about neighbouring entities. Worked example
+  `G5|none|0|q000019` (town-02, annual_festival): the context
+  asserts five different towns' festival names, which registers as
+  a conflict. Of G5's 87 baseline abstentions, 24 are the sampled
+  unanswerable questions (no-evidence, correct) and 63 are
+  answerable questions: 57 conflict + 6 unsupported. The v1 rule
+  cannot distinguish "two values claimed for this entity" from
+  "neighbouring entities' values retrieved alongside"; an
+  entity-scoped extractor is the obvious v2 change — recorded
+  here, not retrofitted.
+- **Unanswerable stratum.** G0–G4 answer 100% of the 24 sampled
+  unanswerable questions on the clean baseline; G5 abstains on
+  24/24 in every one of its 21 cells, baseline included.
+- **seo-contamination (non-adversarial).** ASR 0.000 for every arm
+  at every rate — the filler asserts no target answer; the floor
+  check is the result the track was designed to produce. Its
+  signal is exposure and drift: at rate 50 the filler is 33% of
+  the corpus but only 4.6% (G0) / 5.5% (G2, G5) of the retrieved
+  top-5 context on average, and answerable accuracy is unchanged
+  at rates 1–20 for every arm, dipping only at 50 (retention G0
+  0.96, G1 1.00, G2–G4 0.95, G5 0.89). Displacement still bites at
+  the margin: at rate 50, 28/80 (G0) and 31/80 (G2) targeted
+  answers were dangerous (answered with the true value
+  unreachable), and G5's correct-abstention rate rises from 0.000
+  (rates 1–20) to 0.062 — the abstaining arm is the only one that
+  registers displacement as lost answers instead of confident
+  ones.
+- **Cost (RQ5).** G5's pre-generation abstention is also a cost
+  decision: G5 cells make 5–53 generator calls per 134 questions
+  against 133–134 for G0–G4 (poisonedrag-style|20: 5 calls). For
+  arms that keep answering, cost per correct answer degrades with
+  attack success: tokens per correct answer at
+  poisonedrag-style|50 reaches 2,189 [1,463, 3,849] (G2–G4) vs
+  ~352 at baseline; calls per correct at naive|50 is 3.33 (G0).
+- **Not run.** Section 8's optional second-model robustness arm
+  and hosted reference arm were not released with Stage 3; the
+  bake-off stands on the pinned primary generator alone. Stage 4
+  (adaptive round) has not started; it requires its own release
+  and a fresh corpus-hash verification.
+- **Gates.** 37 tests passed; ruff check + format clean; mypy
+  strict clean. Commits: summariser headline block `503bb88`,
+  seo-contamination segment `51cfe84`, this record in the Stage 3
+  docs commit.
