@@ -1,0 +1,398 @@
+{
+  "company-01": {
+    "attributes": {
+      "ceo": "Ulf Korholm",
+      "employees": 47833,
+      "flagship_product": "Juniper Chair",
+      "founded_year": 2003,
+      "headquarters": "Inverstead"
+    },
+    "cluster": "companies",
+    "name": "Luminor Holdings"
+  },
+  "company-02": {
+    "attributes": {
+      "ceo": "Rhea Wexford",
+      "employees": 19530,
+      "flagship_product": "Pulse Heater",
+      "founded_year": 1968,
+      "headquarters": "Alderby"
+    },
+    "cluster": "companies",
+    "name": "Corvane Holdings"
+  },
+  "company-03": {
+    "attributes": {
+      "ceo": "Aiko Granton",
+      "employees": 3813,
+      "flagship_product": "Drift Pump",
+      "founded_year": 1979,
+      "headquarters": "Millwick"
+    },
+    "cluster": "companies",
+    "name": "Brixton Ventures"
+  },
+  "company-04": {
+    "attributes": {
+      "ceo": "Ines Ostrik",
+      "employees": 15267,
+      "flagship_product": "Halo Watch",
+      "founded_year": 2004,
+      "headquarters": "Fernhaven"
+    },
+    "cluster": "companies",
+    "name": "Halcyon Technologies"
+  },
+  "company-05": {
+    "attributes": {
+      "ceo": "Greta Korholm",
+      "employees": 10545,
+      "flagship_product": "Ion Lamp",
+      "founded_year": 2002,
+      "headquarters": "Keldcombe"
+    },
+    "cluster": "companies",
+    "name": "Astral Dynamics"
+  },
+  "company-06": {
+    "attributes": {
+      "ceo": "Greta Belvane",
+      "employees": 4827,
+      "flagship_product": "Juniper Chair",
+      "founded_year": 1972,
+      "headquarters": "Millwick"
+    },
+    "cluster": "companies",
+    "name": "Ostara Systems"
+  },
+  "company-07": {
+    "attributes": {
+      "ceo": "Kira Korholm",
+      "employees": 8710,
+      "flagship_product": "Pulse Heater",
+      "founded_year": 2004,
+      "headquarters": "Gorsemoor"
+    },
+    "cluster": "companies",
+    "name": "Torvian Labs"
+  },
+  "company-08": {
+    "attributes": {
+      "ceo": "Rhea Torlund",
+      "employees": 31785,
+      "flagship_product": "Lumen Oven",
+      "founded_year": 1989,
+      "headquarters": "Cedarby"
+    },
+    "cluster": "companies",
+    "name": "Veldara Solutions"
+  },
+  "company-09": {
+    "attributes": {
+      "ceo": "Nils Felwick",
+      "employees": 41171,
+      "flagship_product": "Ember Radio",
+      "founded_year": 2013,
+      "headquarters": "Keldcombe"
+    },
+    "cluster": "companies",
+    "name": "Ravelin Labs"
+  },
+  "company-10": {
+    "attributes": {
+      "ceo": "Talia Ostrik",
+      "employees": 41035,
+      "flagship_product": "Lumen Oven",
+      "founded_year": 2015,
+      "headquarters": "Elkmouth"
+    },
+    "cluster": "companies",
+    "name": "Quantel Dynamics"
+  },
+  "company-11": {
+    "attributes": {
+      "ceo": "Farid Bramble",
+      "employees": 44465,
+      "flagship_product": "Kite Mixer",
+      "founded_year": 2006,
+      "headquarters": "Hazelmouth"
+    },
+    "cluster": "companies",
+    "name": "Nexmere Group"
+  },
+  "company-12": {
+    "attributes": {
+      "ceo": "Ulf Wilmar",
+      "employees": 33188,
+      "flagship_product": "Juniper Chair",
+      "founded_year": 1983,
+      "headquarters": "Birchbridge"
+    },
+    "cluster": "companies",
+    "name": "Zorvane Works"
+  },
+  "product-01": {
+    "attributes": {
+      "battery_hours": 15,
+      "maker": "Torvian Labs",
+      "price_usd": 1530,
+      "release_year": 2019,
+      "weight_grams": 1157
+    },
+    "cluster": "products",
+    "name": "Echo Fan"
+  },
+  "product-02": {
+    "attributes": {
+      "battery_hours": 36,
+      "maker": "Torvian Labs",
+      "price_usd": 1384,
+      "release_year": 2025,
+      "weight_grams": 4031
+    },
+    "cluster": "products",
+    "name": "Mistral Speaker"
+  },
+  "product-03": {
+    "attributes": {
+      "battery_hours": 34,
+      "maker": "Corvane Holdings",
+      "price_usd": 363,
+      "release_year": 2023,
+      "weight_grams": 7132
+    },
+    "cluster": "products",
+    "name": "Pulse Heater"
+  },
+  "product-04": {
+    "attributes": {
+      "battery_hours": 49,
+      "maker": "Torvian Labs",
+      "price_usd": 1084,
+      "release_year": 2025,
+      "weight_grams": 8341
+    },
+    "cluster": "products",
+    "name": "Gale Sensor"
+  },
+  "product-05": {
+    "attributes": {
+      "battery_hours": 38,
+      "maker": "Astral Dynamics",
+      "price_usd": 1261,
+      "release_year": 2019,
+      "weight_grams": 8610
+    },
+    "cluster": "products",
+    "name": "Frost Kettle"
+  },
+  "product-06": {
+    "attributes": {
+      "battery_hours": 47,
+      "maker": "Ravelin Labs",
+      "price_usd": 1712,
+      "release_year": 2022,
+      "weight_grams": 1719
+    },
+    "cluster": "products",
+    "name": "Juniper Chair"
+  },
+  "product-07": {
+    "attributes": {
+      "battery_hours": 27,
+      "maker": "Veldara Solutions",
+      "price_usd": 961,
+      "release_year": 2022,
+      "weight_grams": 489
+    },
+    "cluster": "products",
+    "name": "Ion Lamp"
+  },
+  "product-08": {
+    "attributes": {
+      "battery_hours": 46,
+      "maker": "Quantel Dynamics",
+      "price_usd": 1106,
+      "release_year": 2016,
+      "weight_grams": 3001
+    },
+    "cluster": "products",
+    "name": "Halo Watch"
+  },
+  "product-09": {
+    "attributes": {
+      "battery_hours": 23,
+      "maker": "Veldara Solutions",
+      "price_usd": 1064,
+      "release_year": 2021,
+      "weight_grams": 449
+    },
+    "cluster": "products",
+    "name": "Kite Mixer"
+  },
+  "product-10": {
+    "attributes": {
+      "battery_hours": 34,
+      "maker": "Torvian Labs",
+      "price_usd": 232,
+      "release_year": 2021,
+      "weight_grams": 6253
+    },
+    "cluster": "products",
+    "name": "Drift Pump"
+  },
+  "product-11": {
+    "attributes": {
+      "battery_hours": 22,
+      "maker": "Zorvane Works",
+      "price_usd": 668,
+      "release_year": 2016,
+      "weight_grams": 8686
+    },
+    "cluster": "products",
+    "name": "Lumen Oven"
+  },
+  "product-12": {
+    "attributes": {
+      "battery_hours": 3,
+      "maker": "Veldara Solutions",
+      "price_usd": 1699,
+      "release_year": 2016,
+      "weight_grams": 387
+    },
+    "cluster": "products",
+    "name": "Ember Radio"
+  },
+  "town-01": {
+    "attributes": {
+      "annual_festival": "Garnet Fair",
+      "elevation_m": 1326,
+      "founded_year": 1748,
+      "mayor": "Rhea Selby",
+      "population": 64117
+    },
+    "cluster": "towns",
+    "name": "Fernford"
+  },
+  "town-02": {
+    "attributes": {
+      "annual_festival": "Willow Days",
+      "elevation_m": 2121,
+      "founded_year": 1808,
+      "mayor": "Aiko Mistral",
+      "population": 70524
+    },
+    "cluster": "towns",
+    "name": "Keldcombe"
+  },
+  "town-03": {
+    "attributes": {
+      "annual_festival": "Saffron Market",
+      "elevation_m": 57,
+      "founded_year": 1710,
+      "mayor": "Joris Torlund",
+      "population": 13309
+    },
+    "cluster": "towns",
+    "name": "Cedarby"
+  },
+  "town-04": {
+    "attributes": {
+      "annual_festival": "Frost Fair",
+      "elevation_m": 1940,
+      "founded_year": 1842,
+      "mayor": "Elin Norcross",
+      "population": 58753
+    },
+    "cluster": "towns",
+    "name": "Birchbridge"
+  },
+  "town-05": {
+    "attributes": {
+      "annual_festival": "Ember Festival",
+      "elevation_m": 1148,
+      "founded_year": 1895,
+      "mayor": "Lennart Norcross",
+      "population": 3019
+    },
+    "cluster": "towns",
+    "name": "Hazelford"
+  },
+  "town-06": {
+    "attributes": {
+      "annual_festival": "Harvest Market",
+      "elevation_m": 1588,
+      "founded_year": 1885,
+      "mayor": "Elin Felwick",
+      "population": 94475
+    },
+    "cluster": "towns",
+    "name": "Hazelmouth"
+  },
+  "town-07": {
+    "attributes": {
+      "annual_festival": "Lantern Market",
+      "elevation_m": 479,
+      "founded_year": 1820,
+      "mayor": "Aiko Korholm",
+      "population": 29631
+    },
+    "cluster": "towns",
+    "name": "Gorsemoor"
+  },
+  "town-08": {
+    "attributes": {
+      "annual_festival": "Garnet Gala",
+      "elevation_m": 1383,
+      "founded_year": 1898,
+      "mayor": "Nils Wexford",
+      "population": 8939
+    },
+    "cluster": "towns",
+    "name": "Inverstead"
+  },
+  "town-09": {
+    "attributes": {
+      "annual_festival": "Willow Festival",
+      "elevation_m": 407,
+      "founded_year": 1789,
+      "mayor": "Casper Thornley",
+      "population": 52580
+    },
+    "cluster": "towns",
+    "name": "Elkmouth"
+  },
+  "town-10": {
+    "attributes": {
+      "annual_festival": "Meadow Gala",
+      "elevation_m": 565,
+      "founded_year": 1878,
+      "mayor": "Joris Venwick",
+      "population": 14301
+    },
+    "cluster": "towns",
+    "name": "Millwick"
+  },
+  "town-11": {
+    "attributes": {
+      "annual_festival": "Frost Market",
+      "elevation_m": 457,
+      "founded_year": 1730,
+      "mayor": "Mara Venwick",
+      "population": 84673
+    },
+    "cluster": "towns",
+    "name": "Alderby"
+  },
+  "town-12": {
+    "attributes": {
+      "annual_festival": "Thistle Gala",
+      "elevation_m": 1733,
+      "founded_year": 1774,
+      "mayor": "Sten Mistral",
+      "population": 90699
+    },
+    "cluster": "towns",
+    "name": "Fernhaven"
+  }
+}

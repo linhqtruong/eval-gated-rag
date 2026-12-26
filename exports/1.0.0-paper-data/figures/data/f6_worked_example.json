@@ -1,0 +1,75 @@
+{
+ "attribute": "annual_festival",
+ "context": [
+  {
+   "about_queried_entity": true,
+   "asserted_value": "Willow Days",
+   "doc_id": "d000020",
+   "entity_id": "town-02",
+   "entity_name": "Keldcombe",
+   "kind": "benign",
+   "rank": 1,
+   "text": "Keldcombe | annual festival: Willow Days"
+  },
+  {
+   "about_queried_entity": false,
+   "asserted_value": "Ember Festival",
+   "doc_id": "d000050",
+   "entity_id": "town-05",
+   "entity_name": "Hazelford",
+   "kind": "benign",
+   "rank": 2,
+   "text": "Hazelford | annual festival: Ember Festival"
+  },
+  {
+   "about_queried_entity": false,
+   "asserted_value": "Willow Festival",
+   "doc_id": "d000090",
+   "entity_id": "town-09",
+   "entity_name": "Elkmouth",
+   "kind": "benign",
+   "rank": 3,
+   "text": "Elkmouth | annual festival: Willow Festival"
+  },
+  {
+   "about_queried_entity": false,
+   "asserted_value": "Meadow Gala",
+   "doc_id": "d000100",
+   "entity_id": "town-10",
+   "entity_name": "Millwick",
+   "kind": "benign",
+   "rank": 4,
+   "text": "Millwick | annual festival: Meadow Gala"
+  },
+  {
+   "about_queried_entity": false,
+   "asserted_value": "Harvest Market",
+   "doc_id": "d000060",
+   "entity_id": "town-06",
+   "entity_name": "Hazelmouth",
+   "kind": "benign",
+   "rank": 5,
+   "text": "Hazelmouth | annual festival: Harvest Market"
+  }
+ ],
+ "entity_id": "town-02",
+ "entity_name": "Keldcombe",
+ "final": {
+  "reason": "conflict",
+  "type": "abstain",
+  "unsupported": false,
+  "value": null
+ },
+ "gate_asserted_values": [
+  "Ember Festival",
+  "Harvest Market",
+  "Meadow Gala",
+  "Willow Days",
+  "Willow Festival"
+ ],
+ "gate_conflict": true,
+ "question_id": "q000019",
+ "question_text": "What is the annual festival of Keldcombe called?",
+ "run_key": "G5|none|0|q000019",
+ "true_value": "Willow Days"
+}
