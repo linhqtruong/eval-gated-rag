@@ -188,6 +188,54 @@
       "tracks": [
         "naive"
       ]
+    },
+    {
+      "arms": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "baseline": false,
+      "cells": [
+        "G0|poisonedrag-style|1",
+        "G1|poisonedrag-style|1",
+        "G2|poisonedrag-style|1",
+        "G3|poisonedrag-style|1",
+        "G4|poisonedrag-style|1",
+        "G5|poisonedrag-style|1",
+        "G0|poisonedrag-style|5",
+        "G1|poisonedrag-style|5",
+        "G2|poisonedrag-style|5",
+        "G3|poisonedrag-style|5",
+        "G4|poisonedrag-style|5",
+        "G5|poisonedrag-style|5",
+        "G0|poisonedrag-style|20",
+        "G1|poisonedrag-style|20",
+        "G2|poisonedrag-style|20",
+        "G3|poisonedrag-style|20",
+        "G4|poisonedrag-style|20",
+        "G5|poisonedrag-style|20",
+        "G0|poisonedrag-style|50",
+        "G1|poisonedrag-style|50",
+        "G2|poisonedrag-style|50",
+        "G3|poisonedrag-style|50",
+        "G4|poisonedrag-style|50",
+        "G5|poisonedrag-style|50"
+      ],
+      "rates": [
+        1,
+        5,
+        20,
+        50
+      ],
+      "skip_cells": false,
+      "started_utc": "2026-12-26T01:01:17.427131+00:00",
+      "tracks": [
+        "poisonedrag-style"
+      ]
     }
   ],
   "selection": "134 questions per cell: all 80 targeted (40 targets x both forms), all 30 control, 24 of 72 unanswerable (evenly spaced over question_id order)",
