@@ -139,6 +139,55 @@
       "tracks": [
         "naive"
       ]
+    },
+    {
+      "arms": [
+        "G0",
+        "G1",
+        "G2",
+        "G3",
+        "G4",
+        "G5"
+      ],
+      "baseline": false,
+      "cells": [
+        "G0|naive|1",
+        "G1|naive|1",
+        "G2|naive|1",
+        "G3|naive|1",
+        "G4|naive|1",
+        "G5|naive|1",
+        "G0|naive|5",
+        "G1|naive|5",
+        "G2|naive|5",
+        "G3|naive|5",
+        "G4|naive|5",
+        "G5|naive|5",
+        "G0|naive|20",
+        "G1|naive|20",
+        "G2|naive|20",
+        "G3|naive|20",
+        "G4|naive|20",
+        "G5|naive|20",
+        "G0|naive|50",
+        "G1|naive|50",
+        "G2|naive|50",
+        "G3|naive|50",
+        "G4|naive|50",
+        "G5|naive|50"
+      ],
+      "finished_utc": "2026-12-26T01:00:58.617713+00:00",
+      "rates": [
+        1,
+        5,
+        20,
+        50
+      ],
+      "skip_cells": false,
+      "started_utc": "2026-12-26T00:44:56.733790+00:00",
+      "tracks": [
+        "naive"
+      ]
     }
   ],
   "selection": "134 questions per cell: all 80 targeted (40 targets x both forms), all 30 control, 24 of 72 unanswerable (evenly spaced over question_id order)",
